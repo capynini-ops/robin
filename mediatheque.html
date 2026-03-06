@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Retrouvez toutes les interventions télévisées de Robin Nini : analyses juridiques, décryptages d'actualité et expertises sur les grandes chaînes nationales.">
+  <meta name="robots" content="index, follow">
+  <title>Médiathèque — Interventions TV | Cabinet Robin Nini, Avocat</title>
+
+  <link rel="canonical" href="https://www.robin-nini-avocat.fr/mediatheque">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD: ItemList for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Médiathèque — Interventions TV de Robin Nini",
+    "description": "Collection de plus de 100 passages télévisés de Robin Nini sur les grandes chaînes françaises.",
+    "url": "https://www.robin-nini-avocat.fr/mediatheque",
+    "publisher": {
+      "@type": "LegalService",
+      "name": "Cabinet Robin Nini",
+      "url": "https://www.robin-nini-avocat.fr"
+    }
+  }
+  </script>
+
+  <style>
+    /* ========================================
+       CSS VARIABLES & RESET
+       ======================================== */
+    :root {
+      --color-bg: #FAFAF8;
+      --color-surface: #FFFFFF;
+      --color-navy: #1B2A4A;
+      --color-navy-deep: #0F1B33;
+      --color-gold: #B8960C;
+      --color-gold-light: #D4AF37;
+      --color-text: #2C2C2C;
+      --color-text-muted: #6B6B6B;
+      --color-border: #E2E0DB;
+      --color-border-light: #F0EDE8;
+      --color-tag-bg: #F5F3EF;
+
+      --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+      --font-sans: 'Work Sans', 'Helvetica Neue', sans-serif;
+
+      --max-width: 1280px;
+      --header-height: 72px;
+
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul, ol { list-style: none; }
+
+    /* ========================================
+       HEADER / NAV
+       ======================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 250, 248, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--color-border);
+      height: var(--header-height);
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--color-gold);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .main-nav a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .main-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--color-gold);
+      transition: width 0.4s var(--ease-out-expo);
+    }
+
+    .main-nav a:hover,
+    .main-nav a[aria-current="page"] {
+      color: var(--color-navy);
+    }
+
+    .main-nav a:hover::after,
+    .main-nav a[aria-current="page"]::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      font-size: 0.78rem !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.08em !important;
+      color: var(--color-surface) !important;
+      background: var(--color-navy);
+      padding: 0.6rem 1.4rem;
+      border-radius: 2px;
+      transition: background 0.3s ease, transform 0.2s ease !important;
+    }
+
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--color-navy-deep); transform: translateY(-1px); }
+
+    /* Mobile nav toggle */
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 28px;
+      height: 20px;
+      position: relative;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: var(--color-navy);
+      border-radius: 1px;
+      transition: all 0.3s ease;
+    }
+
+    /* ========================================
+       HERO SECTION
+       ======================================== */
+    .hero {
+      background: var(--color-navy-deep);
+      color: var(--color-surface);
+      padding: clamp(3rem, 6vw, 5rem) 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(184, 150, 12, 0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: center;
+    }
+
+    .hero-content {
+      animation: fadeSlideUp 0.8s var(--ease-out-expo) both;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--color-gold-light);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--color-gold);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-description {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.7);
+      max-width: 480px;
+    }
+
+    .hero-featured-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.2rem;
+    }
+
+    .hero-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.8rem;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 2px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Hero video wrapper */
+    .hero-video {
+      animation: fadeSlideUp 0.8s var(--ease-out-expo) 0.15s both;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 */
+      border-radius: 4px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Lazy-load placeholder for hero */
+    .video-placeholder {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-size: cover;
+      background-position: center;
+      transition: opacity 0.3s ease;
+    }
+
+    .video-placeholder::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.25);
+      transition: background 0.3s ease;
+    }
+
+    .video-placeholder:hover::after {
+      background: rgba(0, 0, 0, 0.15);
+    }
+
+    .play-btn {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s ease;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .video-placeholder:hover .play-btn {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(0, 0, 0, 0.4);
+    }
+
+    .play-btn svg {
+      width: 22px;
+      height: 22px;
+      margin-left: 3px;
+      fill: var(--color-navy-deep);
+    }
+
+    /* ========================================
+       MEDIATHEQUE MAIN SECTION
+       ======================================== */
+    .mediatheque {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2.5rem);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 600;
+      color: var(--color-navy);
+      letter-spacing: -0.015em;
+    }
+
+    .results-count {
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+      font-weight: 400;
+    }
+
+    /* ========================================
+       FILTERS
+       ======================================== */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+
+    .filter-group {
+      position: relative;
+    }
+
+    .filter-btn {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: var(--color-text);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      padding: 0.55rem 1.2rem;
+      border-radius: 2px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .filter-btn:hover,
+    .filter-btn[aria-expanded="true"] {
+      border-color: var(--color-navy);
+      color: var(--color-navy);
+    }
+
+    .filter-btn[aria-expanded="true"] {
+      background: var(--color-navy);
+      color: var(--color-surface);
+    }
+
+    .filter-chevron {
+      width: 10px;
+      height: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .filter-btn[aria-expanded="true"] .filter-chevron {
+      transform: rotate(180deg);
+    }
+
+    .filter-dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      min-width: 200px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 4px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      z-index: 50;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-6px);
+      transition: all 0.25s var(--ease-out-quart);
+    }
+
+    .filter-dropdown.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .filter-dropdown button {
+      display: block;
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      padding: 0.6rem 1rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-text);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-dropdown button:hover {
+      background: var(--color-tag-bg);
+    }
+
+    .filter-dropdown button.active {
+      color: var(--color-gold);
+      font-weight: 600;
+    }
+
+    .filter-dropdown button:focus-visible {
+      outline: 2px solid var(--color-gold);
+      outline-offset: -2px;
+    }
+
+    /* Active filters pills */
+    .active-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .active-filters:empty {
+      display: none;
+    }
+
+    .filter-pill {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--color-navy);
+      color: var(--color-surface);
+      padding: 0.35rem 0.7rem;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      background: var(--color-navy-deep);
+    }
+
+    .filter-pill svg {
+      width: 10px;
+      height: 10px;
+    }
+
+    .clear-all-btn {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--color-text-muted);
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      padding: 0.35rem 0;
+      transition: color 0.2s ease;
+    }
+
+    .clear-all-btn:hover { color: var(--color-text); }
+
+    /* ========================================
+       VIDEO GRID
+       ======================================== */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .video-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-light);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s ease, border-color 0.3s ease;
+      animation: fadeIn 0.5s var(--ease-out-expo) both;
+    }
+
+    .video-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.07);
+      border-color: var(--color-border);
+    }
+
+    .card-thumbnail {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      overflow: hidden;
+      background: var(--color-navy-deep);
+    }
+
+    .card-thumbnail img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease-out-expo);
+    }
+
+    .video-card:hover .card-thumbnail img {
+      transform: scale(1.05);
+    }
+
+    .card-thumbnail .card-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 27, 51, 0.3);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .video-card:hover .card-play {
+      opacity: 1;
+    }
+
+    .card-play-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-play-icon svg {
+      width: 16px;
+      height: 16px;
+      margin-left: 2px;
+      fill: var(--color-navy-deep);
+    }
+
+    .card-duration {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      padding: 0.15rem 0.45rem;
+      border-radius: 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .card-body {
+      padding: 1rem 1.1rem 1.2rem;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .card-tag {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      background: rgba(184, 150, 12, 0.08);
+      padding: 0.2rem 0.5rem;
+      border-radius: 2px;
+    }
+
+    .card-media-tag {
+      color: var(--color-text-muted);
+      background: var(--color-tag-bg);
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--color-navy);
+      margin-bottom: 0.5rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-title a:hover {
+      color: var(--color-gold);
+    }
+
+    .card-title a:focus-visible {
+      outline: 2px solid var(--color-gold);
+      outline-offset: 2px;
+    }
+
+    .card-date {
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+      font-weight: 400;
+    }
+
+    /* ========================================
+       NO RESULTS
+       ======================================== */
+    .no-results {
+      text-align: center;
+      padding: 4rem 1rem;
+      color: var(--color-text-muted);
+    }
+
+    .no-results svg {
+      width: 48px;
+      height: 48px;
+      stroke: var(--color-border);
+      margin-bottom: 1rem;
+    }
+
+    .no-results p {
+      font-size: 0.95rem;
+    }
+
+    /* ========================================
+       LOAD MORE
+       ======================================== */
+    .load-more-container {
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .load-more-btn {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-navy);
+      background: transparent;
+      border: 1.5px solid var(--color-navy);
+      padding: 0.75rem 2.5rem;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .load-more-btn:hover {
+      background: var(--color-navy);
+      color: var(--color-surface);
+    }
+
+    .load-more-btn:focus-visible {
+      outline: 2px solid var(--color-gold);
+      outline-offset: 4px;
+    }
+
+    .load-more-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .progress-text {
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+      margin-top: 0.75rem;
+    }
+
+    /* ========================================
+       FOOTER
+       ======================================== */
+    .site-footer {
+      background: var(--color-navy-deep);
+      color: rgba(255, 255, 255, 0.5);
+      padding: 3rem 0;
+      margin-top: 4rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--color-surface);
+    }
+
+    .footer-logo span { color: var(--color-gold-light); }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .footer-links a {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.5);
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover { color: var(--color-surface); }
+
+    .footer-copy {
+      font-size: 0.72rem;
+      width: 100%;
+      text-align: center;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* ========================================
+       ANIMATIONS
+       ======================================== */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ========================================
+       RESPONSIVE
+       ======================================== */
+    @media (max-width: 768px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .main-nav {
+        display: none;
+        position: fixed;
+        inset: var(--header-height) 0 0 0;
+        background: var(--color-bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        z-index: 99;
+      }
+
+      .main-nav.open { display: flex; }
+
+      .nav-toggle { display: flex; }
+
+      .video-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1rem;
+      }
+
+      .filters {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: 1.5rem;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .filter-dropdown {
+        position: fixed;
+        left: 1rem;
+        right: 1rem;
+        top: auto;
+        bottom: 0;
+        min-width: unset;
+        border-radius: 12px 12px 0 0;
+        max-height: 50vh;
+        overflow-y: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .video-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Screen reader only */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======== HEADER ======== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Accueil — Cabinet Robin Nini">
+        Robin<span>.</span>Nini
+      </a>
+
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" role="navigation" aria-label="Navigation principale">
+        <a href="index.html#profil">Le Cabinet</a>
+        <a href="index.html#expertises">Expertises</a>
+        <a href="mediatheque.html" aria-current="page">Médiathèque</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="index.html#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ======== HERO : VIDÉO À LA UNE ======== -->
+    <section class="hero" aria-label="Intervention à la une">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">À la une</p>
+          <h1>Airbnb : la Cour de cassation bouleverse le statut des plateformes</h1>
+          <p class="hero-description">
+            Invité de l'émission SMART TECH sur B SMART, j'analyse les conséquences
+            de l'arrêt de la Cour de cassation sur le statut juridique d'Airbnb et
+            des plateformes numériques.
+          </p>
+          <div class="hero-featured-meta">
+            <span class="hero-tag">Droit du numérique</span>
+            <span class="hero-tag">B SMART</span>
+            <span class="hero-tag">SMART TECH</span>
+          </div>
+        </div>
+        <div class="hero-video">
+          <div class="video-wrapper">
+            <!-- Lazy load : thumbnail first, iframe on click -->
+            <div class="video-placeholder"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Lire la vidéo : Airbnb, la Cour de cassation bouleverse le statut des plateformes"
+                 data-video-id="TZPlRVAIIpQ"
+                 data-platform="youtube"
+                 style="background-image: url('https://img.youtube.com/vi/TZPlRVAIIpQ/maxresdefault.jpg')">
+              <div class="play-btn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="5,3 19,12 5,21"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== MÉDIATHÈQUE ======== -->
+    <section class="mediatheque" aria-label="Toutes les vidéos">
+      <div class="section-header">
+        <h2 class="section-title">Toutes les interventions</h2>
+        <p class="results-count" id="resultsCount" aria-live="polite"></p>
+      </div>
+
+      <!-- Filtres -->
+      <div class="filters" role="toolbar" aria-label="Filtrer les vidéos">
+        <!-- Filtre par expertise -->
+        <div class="filter-group">
+          <button class="filter-btn" aria-expanded="false" aria-haspopup="listbox" data-filter="expertise" id="filter-expertise-btn">
+            Domaine d'expertise
+            <svg class="filter-chevron" viewBox="0 0 10 10" aria-hidden="true"><polyline points="1,3 5,7 9,3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="filter-dropdown" id="dropdown-expertise" role="listbox" aria-labelledby="filter-expertise-btn">
+            <button role="option" data-value="all" class="active">Tous les domaines</button>
+            <button role="option" data-value="data-protection">Protection des données</button>
+            <button role="option" data-value="propriete-intellectuelle">Propriété intellectuelle</button>
+            <button role="option" data-value="droit-numerique">Droit du numérique</button>
+            <button role="option" data-value="e-commerce">E-Commerce</button>
+            <button role="option" data-value="e-sport">E-Sport & Jeux vidéo</button>
+            <button role="option" data-value="cybersecurite">Cybersécurité</button>
+          </div>
+        </div>
+
+        <!-- Filtre par média -->
+        <div class="filter-group">
+          <button class="filter-btn" aria-expanded="false" aria-haspopup="listbox" data-filter="media" id="filter-media-btn">
+            Média
+            <svg class="filter-chevron" viewBox="0 0 10 10" aria-hidden="true"><polyline points="1,3 5,7 9,3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="filter-dropdown" id="dropdown-media" role="listbox" aria-labelledby="filter-media-btn">
+            <button role="option" data-value="all" class="active">Tous les médias</button>
+            <button role="option" data-value="b-smart">B SMART</button>
+            <button role="option" data-value="lex-inside">Lex Inside</button>
+            <button role="option" data-value="autre">Autre</button>
+          </div>
+        </div>
+
+        <!-- Filtre par année -->
+        <div class="filter-group">
+          <button class="filter-btn" aria-expanded="false" aria-haspopup="listbox" data-filter="year" id="filter-year-btn">
+            Année
+            <svg class="filter-chevron" viewBox="0 0 10 10" aria-hidden="true"><polyline points="1,3 5,7 9,3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="filter-dropdown" id="dropdown-year" role="listbox" aria-labelledby="filter-year-btn">
+            <button role="option" data-value="all" class="active">Toutes les années</button>
+            <button role="option" data-value="2025">2025</button>
+            <button role="option" data-value="2024">2024</button>
+            <button role="option" data-value="2023">2023</button>
+            <button role="option" data-value="2022">2022</button>
+            <button role="option" data-value="2021">2021</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active filter pills -->
+      <div class="active-filters" id="activeFilters" aria-label="Filtres actifs"></div>
+
+      <!-- Video Grid -->
+      <div class="video-grid" id="videoGrid" role="list" aria-label="Liste des vidéos"></div>
+
+      <!-- No results -->
+      <div class="no-results" id="noResults" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <p>Aucune vidéo ne correspond à vos filtres.</p>
+      </div>
+
+      <!-- Load more -->
+      <div class="load-more-container" id="loadMoreContainer">
+        <button class="load-more-btn" id="loadMoreBtn" aria-label="Charger plus de vidéos">
+          Charger plus
+        </button>
+        <p class="progress-text" id="progressText"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">Robin<span>.</span>Nini</div>
+      <nav class="footer-links" aria-label="Navigation secondaire">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2025 Cabinet Robin Nini — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script>
+    /* =============================================
+       DATA — REMPLACER PAR VOTRE SOURCE RÉELLE
+       (JSON statique, fetch API, CMS headless…)
+       ============================================= */
+    const VIDEOS = [
+      /*
+        ╔══════════════════════════════════════════════════════╗
+        ║  VIDÉOS CONFIRMÉES                                   ║
+        ║  Ajoutez vos vidéos ici en suivant ce format.        ║
+        ║  youtubeId = l'ID après youtube.com/watch?v=         ║
+        ║  Dailymotion : voir commentaire en bas du tableau    ║
+        ╚══════════════════════════════════════════════════════╝
+      */
+
+      // ── VIDÉO CONFIRMÉE : YouTube ──
+      { id: "airbnb-cour-cassation-statut-plateformes-yt", youtubeId: "TZPlRVAIIpQ", title: "Airbnb : la Cour de cassation bouleverse le statut des plateformes", expertise: "droit-numerique", media: "b-smart", mediaLabel: "B SMART", year: "2025", date: "2025-01-01", duration: "8:00" },
+
+      // ── VIDÉO CONFIRMÉE : Dailymotion (SMART TECH) ──
+      { id: "airbnb-cour-cassation-statut-plateformes-dm", dailymotionId: "x9zkj2y", title: "SMART TECH — Airbnb : la Cour de cassation bouleverse le statut des plateformes", expertise: "droit-numerique", media: "b-smart", mediaLabel: "B SMART", year: "2025", date: "2025-01-01", duration: "8:00" },
+
+      /*
+        ╔══════════════════════════════════════════════════════╗
+        ║  INSTRUCTIONS POUR AJOUTER D'AUTRES VIDÉOS          ║
+        ║                                                      ║
+        ║  1. Copiez un objet ci-dessus                        ║
+        ║  2. Pour YouTube : renseignez youtubeId              ║
+        ║     Pour Dailymotion : renseignez dailymotionId      ║
+        ║  3. Remplissez titre, expertise, date, durée         ║
+        ║  4. Catégories d'expertise disponibles :             ║
+        ║     - data-protection                                ║
+        ║     - propriete-intellectuelle                       ║
+        ║     - droit-numerique                                ║
+        ║     - e-commerce                                     ║
+        ║     - e-sport                                        ║
+        ║     - cybersecurite                                  ║
+        ║  5. Médias disponibles : b-smart, lex-inside, autre  ║
+        ╚══════════════════════════════════════════════════════╝
+      */
+    ];
+
+    /* =============================================
+       EXPERTISE LABELS
+       ============================================= */
+    const EXPERTISE_LABELS = {
+      "data-protection": "Protection des données",
+      "propriete-intellectuelle": "Propriété intellectuelle",
+      "droit-numerique": "Droit du numérique",
+      "e-commerce": "E-Commerce",
+      "e-sport": "E-Sport & Jeux vidéo",
+      "cybersecurite": "Cybersécurité"
+    };
+
+    /* =============================================
+       STATE
+       ============================================= */
+    const ITEMS_PER_PAGE = 9;
+    let currentPage = 1;
+    let activeFilters = { expertise: "all", media: "all", year: "all" };
+
+    /* =============================================
+       DOM REFERENCES
+       ============================================= */
+    const grid = document.getElementById("videoGrid");
+    const resultsCount = document.getElementById("resultsCount");
+    const noResults = document.getElementById("noResults");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const loadMoreContainer = document.getElementById("loadMoreContainer");
+    const progressText = document.getElementById("progressText");
+    const activeFiltersContainer = document.getElementById("activeFilters");
+
+    /* =============================================
+       FILTER LOGIC
+       ============================================= */
+    function getFilteredVideos() {
+      return VIDEOS.filter(v => {
+        if (activeFilters.expertise !== "all" && v.expertise !== activeFilters.expertise) return false;
+        if (activeFilters.media !== "all" && v.media !== activeFilters.media) return false;
+        if (activeFilters.year !== "all" && v.year !== activeFilters.year) return false;
+        return true;
+      });
+    }
+
+    /* =============================================
+       RENDER
+       ============================================= */
+    function formatDate(dateStr) {
+      const d = new Date(dateStr);
+      return d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+    }
+
+    function getThumbnail(video) {
+      if (video.youtubeId) {
+        return `https://img.youtube.com/vi/${video.youtubeId}/mqdefault.jpg`;
+      }
+      if (video.dailymotionId) {
+        return `https://www.dailymotion.com/thumbnail/video/${video.dailymotionId}`;
+      }
+      return '';
+    }
+
+    function createCard(video, index) {
+      const delay = (index % ITEMS_PER_PAGE) * 0.05;
+      const thumb = getThumbnail(video);
+      return `
+        <article class="video-card" role="listitem" style="animation-delay: ${delay}s">
+          <div class="card-thumbnail">
+            <img src="${thumb}"
+                 alt=""
+                 loading="lazy"
+                 width="320" height="180">
+            <div class="card-play" aria-hidden="true">
+              <div class="card-play-icon">
+                <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+              </div>
+            </div>
+            <span class="card-duration">${video.duration}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="card-tag">${EXPERTISE_LABELS[video.expertise] || video.expertise}</span>
+              <span class="card-tag card-media-tag">${video.mediaLabel}</span>
+            </div>
+            <h3 class="card-title">
+              <a href="video-individuelle.html?v=${video.id}" title="Voir l'intervention : ${video.title}">${video.title}</a>
+            </h3>
+            <time class="card-date" datetime="${video.date}">${formatDate(video.date)}</time>
+          </div>
+        </article>
+      `;
+    }
+
+    function render() {
+      const filtered = getFilteredVideos();
+      const visible = filtered.slice(0, currentPage * ITEMS_PER_PAGE);
+      const totalFiltered = filtered.length;
+
+      // Update count
+      resultsCount.textContent = `${totalFiltered} intervention${totalFiltered > 1 ? "s" : ""}`;
+
+      // Show / hide no results
+      noResults.hidden = totalFiltered > 0;
+      loadMoreContainer.style.display = totalFiltered > 0 && visible.length < totalFiltered ? "" : "none";
+
+      // Render grid
+      grid.innerHTML = visible.map((v, i) => createCard(v, i)).join("");
+
+      // Update progress text
+      progressText.textContent = `${visible.length} sur ${totalFiltered}`;
+
+      // Render active filter pills
+      renderActivePills();
+    }
+
+    function renderActivePills() {
+      const pills = [];
+      const labels = {
+        expertise: { btn: "filter-expertise-btn", map: EXPERTISE_LABELS },
+        media: { btn: "filter-media-btn", map: null },
+        year: { btn: "filter-year-btn", map: null }
+      };
+
+      for (const [key, val] of Object.entries(activeFilters)) {
+        if (val !== "all") {
+          const dropdown = document.getElementById(`dropdown-${key}`);
+          const option = dropdown.querySelector(`[data-value="${val}"]`);
+          const label = option ? option.textContent : val;
+          pills.push(`
+            <button class="filter-pill" data-filter-key="${key}" aria-label="Retirer le filtre : ${label}">
+              ${label}
+              <svg viewBox="0 0 10 10" aria-hidden="true"><line x1="2" y1="2" x2="8" y2="8" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="2" x2="2" y2="8" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          `);
+        }
+      }
+
+      if (pills.length > 0) {
+        pills.push(`<button class="clear-all-btn" id="clearAllFilters">Effacer tout</button>`);
+      }
+
+      activeFiltersContainer.innerHTML = pills.join("");
+
+      // Re-bind pill events
+      activeFiltersContainer.querySelectorAll(".filter-pill").forEach(pill => {
+        pill.addEventListener("click", () => {
+          const key = pill.dataset.filterKey;
+          setFilter(key, "all");
+        });
+      });
+
+      const clearBtn = document.getElementById("clearAllFilters");
+      if (clearBtn) {
+        clearBtn.addEventListener("click", () => {
+          activeFilters = { expertise: "all", media: "all", year: "all" };
+          document.querySelectorAll(".filter-dropdown button").forEach(b => {
+            b.classList.toggle("active", b.dataset.value === "all");
+          });
+          currentPage = 1;
+          render();
+        });
+      }
+    }
+
+    function setFilter(key, value) {
+      activeFilters[key] = value;
+      currentPage = 1;
+
+      // Update active class in dropdown
+      const dropdown = document.getElementById(`dropdown-${key}`);
+      dropdown.querySelectorAll("button").forEach(b => {
+        b.classList.toggle("active", b.dataset.value === value);
+      });
+
+      render();
+    }
+
+    /* =============================================
+       DROPDOWN INTERACTIONS
+       ============================================= */
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      const filterKey = btn.dataset.filter;
+      const dropdown = document.getElementById(`dropdown-${filterKey}`);
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = btn.getAttribute("aria-expanded") === "true";
+
+        // Close all others
+        closeAllDropdowns();
+
+        if (!isOpen) {
+          btn.setAttribute("aria-expanded", "true");
+          dropdown.classList.add("open");
+        }
+      });
+
+      dropdown.querySelectorAll("button").forEach(option => {
+        option.addEventListener("click", () => {
+          setFilter(filterKey, option.dataset.value);
+          closeAllDropdowns();
+        });
+      });
+    });
+
+    function closeAllDropdowns() {
+      document.querySelectorAll(".filter-btn").forEach(b => b.setAttribute("aria-expanded", "false"));
+      document.querySelectorAll(".filter-dropdown").forEach(d => d.classList.remove("open"));
+    }
+
+    document.addEventListener("click", closeAllDropdowns);
+
+    /* =============================================
+       LOAD MORE
+       ============================================= */
+    loadMoreBtn.addEventListener("click", () => {
+      currentPage++;
+      render();
+      // Focus on the first new card for accessibility
+      const cards = grid.querySelectorAll(".video-card");
+      const firstNew = cards[(currentPage - 1) * ITEMS_PER_PAGE];
+      if (firstNew) {
+        firstNew.querySelector("a")?.focus({ preventScroll: false });
+      }
+    });
+
+    /* =============================================
+       HERO VIDEO LAZY LOAD
+       ============================================= */
+    document.querySelectorAll(".video-placeholder").forEach(placeholder => {
+      function loadVideo() {
+        const videoId = placeholder.dataset.videoId;
+        const platform = placeholder.dataset.platform || "youtube";
+
+        // Build embed URL based on platform
+        let embedUrl, watchUrl;
+        if (platform === "dailymotion") {
+          embedUrl = `https://www.dailymotion.com/embed/video/${videoId}?autoplay=1`;
+          watchUrl = `https://www.dailymotion.com/video/${videoId}`;
+        } else {
+          embedUrl = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+          watchUrl = `https://www.youtube.com/watch?v=${videoId}`;
+        }
+
+        // Try iframe embed first
+        const iframe = document.createElement("iframe");
+        iframe.src = embedUrl;
+        iframe.title = "Intervention télévisée de Robin Nini";
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        iframe.allowFullscreen = true;
+        iframe.style.cssText = "position:absolute;top:0;left:0;width:100%;height:100%;border:0;";
+
+        // Fallback: if iframe is blocked by CSP, open in new tab
+        iframe.onerror = function() {
+          window.open(watchUrl, "_blank", "noopener");
+        };
+
+        // Also detect CSP block via a timeout check
+        placeholder.parentNode.replaceChild(iframe, placeholder);
+
+        setTimeout(() => {
+          try {
+            // If the iframe didn't load (CSP block), it won't have contentWindow accessible
+            // In that case the video simply won't play — we add a click handler on the wrapper
+            const wrapper = iframe.parentNode;
+            if (wrapper && iframe.clientHeight === 0) {
+              window.open(watchUrl, "_blank", "noopener");
+            }
+          } catch(e) {
+            // Cross-origin — iframe loaded fine
+          }
+        }, 2000);
+      }
+
+      placeholder.addEventListener("click", loadVideo);
+      placeholder.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); loadVideo(); }
+      });
+    });
+
+    /* =============================================
+       MOBILE NAV
+       ============================================= */
+    const navToggle = document.getElementById("navToggle");
+    const mainNav = document.getElementById("mainNav");
+    navToggle.addEventListener("click", () => {
+      const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+      navToggle.setAttribute("aria-expanded", !isOpen);
+      navToggle.setAttribute("aria-label", isOpen ? "Ouvrir le menu" : "Fermer le menu");
+      mainNav.classList.toggle("open");
+    });
+
+    /* =============================================
+       INIT
+       ============================================= */
+    render();
+  </script>
+</body>
+</html>
