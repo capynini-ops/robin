@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Robin Nini — Avocat Senior Associate chez August Debouzy, spécialisé en protection des données personnelles, propriété intellectuelle, droit du numérique, e-commerce et e-sport. Barreau de Paris.">
+  <meta name="robots" content="index, follow">
+  <title>Robin Nini — Avocat IP/IT & Data Protection | August Debouzy, Paris</title>
+
+  <link rel="canonical" href="https://www.robin-nini-avocat.fr">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Robin Nini — Avocat IP/IT & Data Protection">
+  <meta property="og:description" content="Senior Associate chez August Debouzy. Spécialiste en protection des données, propriété intellectuelle, projets numériques et e-sport.">
+  <meta property="og:url" content="https://www.robin-nini-avocat.fr">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Schema.org Person + LegalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Attorney",
+    "name": "Robin Nini",
+    "jobTitle": "Senior Associate — Avocat au Barreau de Paris",
+    "worksFor": {
+      "@type": "LegalService",
+      "name": "August Debouzy",
+      "url": "https://www.august-debouzy.com"
+    },
+    "url": "https://www.robin-nini-avocat.fr",
+    "telephone": "+33 1 45 61 59 82",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Paris",
+      "addressCountry": "FR"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "King's College London"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Université Paris II Panthéon-Assas"
+      }
+    ],
+    "knowsAbout": [
+      "Protection des données personnelles",
+      "RGPD",
+      "Propriété intellectuelle",
+      "Droit du numérique",
+      "E-commerce",
+      "E-sport",
+      "Cybersécurité",
+      "Intelligence artificielle"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/ninirobinavocat/",
+      "https://www.august-debouzy.com/en/team/1915-robin-nini"
+    ]
+  }
+  </script>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========================================
+       VARIABLES & RESET
+       ======================================== */
+    :root {
+      --color-bg: #FAFAF8;
+      --color-surface: #FFFFFF;
+      --color-navy: #1B2A4A;
+      --color-navy-deep: #0F1B33;
+      --color-navy-90: rgba(27, 42, 74, 0.9);
+      --color-gold: #B8960C;
+      --color-gold-light: #D4AF37;
+      --color-gold-soft: rgba(184, 150, 12, 0.08);
+      --color-text: #2C2C2C;
+      --color-text-muted: #6B6B6B;
+      --color-border: #E2E0DB;
+      --color-border-light: #F0EDE8;
+      --color-tag-bg: #F5F3EF;
+
+      --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+      --font-sans: 'Work Sans', 'Helvetica Neue', sans-serif;
+
+      --max-width: 1280px;
+      --header-height: 72px;
+
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border-width: 0;
+    }
+
+    /* ========================================
+       HEADER
+       ======================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 250, 248, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--color-border);
+      height: var(--header-height);
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--color-gold); }
+
+    .main-nav { display: flex; align-items: center; gap: 2rem; }
+
+    .main-nav a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .main-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 0; height: 1.5px;
+      background: var(--color-gold);
+      transition: width 0.4s var(--ease-out-expo);
+    }
+
+    .main-nav a:hover { color: var(--color-navy); }
+    .main-nav a:hover::after { width: 100%; }
+
+    .nav-cta {
+      font-size: 0.78rem !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.08em !important;
+      color: var(--color-surface) !important;
+      background: var(--color-navy);
+      padding: 0.6rem 1.4rem;
+      border-radius: 2px;
+      transition: background 0.3s ease, transform 0.2s ease !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--color-navy-deep); transform: translateY(-1px); }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 28px; height: 20px;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .nav-toggle span {
+      display: block; width: 100%; height: 2px;
+      background: var(--color-navy); border-radius: 1px;
+      transition: all 0.3s ease;
+    }
+
+    /* ========================================
+       HERO
+       ======================================== */
+    .hero {
+      background: var(--color-navy-deep);
+      color: var(--color-surface);
+      position: relative;
+      overflow: hidden;
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -10%;
+      width: 60%;
+      height: 140%;
+      background: radial-gradient(ellipse at center, rgba(184, 150, 12, 0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Decorative geometric accent */
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--color-gold) 50%, transparent 100%);
+      opacity: 0.3;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: clamp(4rem, 8vw, 6rem) clamp(1rem, 4vw, 2.5rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(3rem, 5vw, 5rem);
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-content {
+      animation: fadeSlideUp 0.9s var(--ease-out-expo) both;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-gold-light);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 1.5px;
+      background: var(--color-gold);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      font-weight: 400;
+      font-style: italic;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-description {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.7);
+      max-width: 500px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-badge {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.8rem;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 2px;
+      color: rgba(255,255,255,0.6);
+    }
+
+    .hero-badge--gold {
+      border-color: rgba(212, 175, 55, 0.3);
+      color: var(--color-gold-light);
+      background: rgba(212, 175, 55, 0.06);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 2px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn--primary {
+      background: var(--color-gold);
+      color: var(--color-navy-deep);
+    }
+    .btn--primary:hover { background: var(--color-gold-light); transform: translateY(-2px); }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--color-surface);
+      border: 1.5px solid rgba(255,255,255,0.3);
+    }
+    .btn--outline:hover { border-color: var(--color-surface); }
+
+    /* Hero portrait side */
+    .hero-visual {
+      animation: fadeSlideUp 0.9s var(--ease-out-expo) 0.15s both;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .portrait-frame {
+      width: clamp(280px, 22vw, 360px);
+      aspect-ratio: 1 / 1;
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      background: linear-gradient(135deg, rgba(27,42,74,0.8), rgba(15,27,51,0.9));
+      border: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-placeholder {
+      text-align: center;
+      color: rgba(255,255,255,0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .portrait-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .portrait-placeholder .initials {
+      font-family: var(--font-serif);
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: block;
+      margin-bottom: 0.5rem;
+      color: rgba(255,255,255,0.12);
+    }
+
+    .portrait-placeholder .photo-note {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero-firm-link {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.4);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: color 0.3s ease;
+    }
+    .hero-firm-link:hover { color: rgba(255,255,255,0.7); }
+
+    /* ========================================
+       SECTIONS COMMON
+       ======================================== */
+    .section {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 2.5rem);
+    }
+
+    .section-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 20px; height: 1.5px;
+      background: var(--color-gold);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+      font-weight: 600;
+      color: var(--color-navy);
+      letter-spacing: -0.015em;
+      margin-bottom: 1rem;
+    }
+
+    .section-intro {
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+      line-height: 1.75;
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+    }
+
+    /* ========================================
+       ABOUT / PROFIL
+       ======================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--color-text);
+    }
+
+    .about-text p { margin-bottom: 1.2rem; }
+    .about-text p:last-child { margin-bottom: 0; }
+
+    .about-sidebar {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-light);
+      border-radius: 4px;
+      padding: 1.5rem;
+    }
+
+    .sidebar-block {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+
+    .sidebar-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .sidebar-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .sidebar-value {
+      font-size: 0.88rem;
+      color: var(--color-text);
+      line-height: 1.5;
+    }
+
+    .sidebar-value a {
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      text-decoration-color: var(--color-border);
+      transition: text-decoration-color 0.2s ease;
+    }
+    .sidebar-value a:hover { text-decoration-color: var(--color-gold); }
+
+    /* ========================================
+       EXPERTISES
+       ======================================== */
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .expertise-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-light);
+      border-radius: 4px;
+      padding: 1.5rem 1.8rem;
+      transition: transform 0.4s var(--ease-out-expo), box-shadow 0.4s ease, border-color 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .expertise-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 0;
+      background: var(--color-gold);
+      transition: height 0.4s var(--ease-out-expo);
+    }
+
+    .expertise-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+      border-color: var(--color-border);
+    }
+
+    .expertise-card:hover::before { height: 100%; }
+
+    .expertise-icon {
+      width: 36px; height: 36px;
+      margin-bottom: 1rem;
+      color: var(--color-gold);
+    }
+
+    .expertise-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .expertise-card p {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      line-height: 1.65;
+    }
+
+    /* ========================================
+       PARCOURS / TIMELINE
+       ======================================== */
+    .timeline {
+      position: relative;
+      padding-left: 2.5rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 8px;
+      width: 1px; height: 100%;
+      background: var(--color-border);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2.5rem;
+    }
+
+    .timeline-item:last-child { margin-bottom: 0; }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.5rem;
+      top: 6px;
+      width: 17px; height: 17px;
+      border-radius: 50%;
+      background: var(--color-bg);
+      border: 2px solid var(--color-gold);
+    }
+
+    .timeline-dot--active {
+      background: var(--color-gold);
+    }
+
+    .timeline-date {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      margin-bottom: 0.2rem;
+    }
+
+    .timeline-org {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--color-text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-desc {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+
+    /* ========================================
+       PUBLICATIONS
+       ======================================== */
+    .publications-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .publication-item {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-light);
+      border-radius: 4px;
+      padding: 1.2rem 1.5rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: border-color 0.3s ease, transform 0.3s var(--ease-out-expo);
+    }
+
+    .publication-item:hover {
+      border-color: var(--color-border);
+      transform: translateX(4px);
+    }
+
+    .pub-icon {
+      width: 32px; min-width: 32px; height: 32px;
+      color: var(--color-gold);
+      margin-top: 2px;
+    }
+
+    .pub-content { flex: 1; }
+
+    .pub-tag {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      background: var(--color-gold-soft);
+      padding: 0.2rem 0.5rem;
+      border-radius: 2px;
+      display: inline-block;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      line-height: 1.35;
+      margin-bottom: 0.2rem;
+    }
+
+    .pub-meta {
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ========================================
+       DISTINCTION / RECOGNITION
+       ======================================== */
+    .distinction-banner {
+      background: var(--color-navy-deep);
+      color: var(--color-surface);
+      border-radius: 4px;
+      padding: 2rem 2.5rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .distinction-icon {
+      width: 48px; min-width: 48px; height: 48px;
+      color: var(--color-gold-light);
+    }
+
+    .distinction-text h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .distinction-text p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.5;
+    }
+
+    /* ========================================
+       CONTACT
+       ======================================== */
+    .contact-section {
+      background: var(--color-navy-deep);
+      color: var(--color-surface);
+      padding: clamp(3rem, 6vw, 5rem) 0;
+      position: relative;
+    }
+
+    .contact-section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+      opacity: 0.3;
+    }
+
+    .contact-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .contact-info p {
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+    }
+
+    .contact-item svg {
+      width: 18px; height: 18px;
+      stroke: var(--color-gold-light);
+      fill: none;
+      stroke-width: 1.5;
+      min-width: 18px;
+    }
+
+    .contact-item a {
+      color: rgba(255,255,255,0.7);
+      transition: color 0.2s ease;
+    }
+    .contact-item a:hover { color: var(--color-surface); }
+
+    /* Contact form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .form-group label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      padding: 0.7rem 1rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 2px;
+      color: var(--color-surface);
+      transition: border-color 0.3s ease;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--color-gold);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-submit {
+      align-self: flex-start;
+    }
+
+    .btn--gold {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.85rem 2.5rem;
+      background: var(--color-gold);
+      color: var(--color-navy-deep);
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn--gold:hover {
+      background: var(--color-gold-light);
+      transform: translateY(-2px);
+    }
+
+    .form-confirmation {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-top: 1rem;
+      padding: 1rem 1.2rem;
+      background: rgba(184, 150, 12, 0.1);
+      border: 1px solid rgba(184, 150, 12, 0.25);
+      border-radius: 4px;
+      animation: fadeSlideUp 0.5s var(--ease-out-expo) both;
+    }
+
+    .form-confirmation[hidden] { display: none; }
+
+    .form-confirmation p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .form-confirmation svg {
+      min-width: 24px;
+    }
+
+    /* ========================================
+       FOOTER
+       ======================================== */
+    .site-footer {
+      background: #080E1A;
+      color: rgba(255,255,255,0.4);
+      padding: 2rem 0;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2.5rem);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 700;
+      color: rgba(255,255,255,0.6);
+    }
+    .footer-logo span { color: var(--color-gold-light); }
+
+    .footer-links { display: flex; gap: 1.5rem; }
+
+    .footer-links a {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.4);
+      transition: color 0.3s ease;
+    }
+    .footer-links a:hover { color: rgba(255,255,255,0.7); }
+
+    .footer-copy {
+      width: 100%;
+      text-align: center;
+      font-size: 0.7rem;
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* ========================================
+       ANIMATIONS
+       ======================================== */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s var(--ease-out-expo), transform 0.7s var(--ease-out-expo);
+    }
+
+    .animate-on-scroll.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ========================================
+       RESPONSIVE
+       ======================================== */
+    @media (max-width: 768px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-content { order: 2; }
+      .hero-visual { order: 1; }
+
+      .hero-description { margin-left: auto; margin-right: auto; }
+      .hero-badges { justify-content: center; }
+      .hero-cta-group { justify-content: center; }
+
+      .main-nav {
+        display: none;
+        position: fixed;
+        inset: var(--header-height) 0 0 0;
+        background: var(--color-bg);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        z-index: 99;
+      }
+      .main-nav.open { display: flex; }
+      .nav-toggle { display: flex; }
+
+      .about-grid { grid-template-columns: 1fr; }
+      .expertise-grid { grid-template-columns: 1fr; }
+      .contact-inner { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+
+      .distinction-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======== HEADER ======== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Accueil">Robin<span>.</span>Nini</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" role="navigation" aria-label="Navigation principale">
+        <a href="#profil">Profil</a>
+        <a href="#expertises">Expertises</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#publications">Publications</a>
+        <a href="/mediatheque">Médiathèque</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" aria-label="Présentation">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Avocat au Barreau de Paris</p>
+          <h1>Robin Nini</h1>
+          <p class="hero-subtitle">Senior Associate — August Debouzy</p>
+          <p class="hero-description">
+            Avocat spécialisé en droit des nouvelles technologies et protection des données personnelles.
+            J'accompagne des clients français et internationaux, en conseil et en contentieux, sur l'ensemble
+            des enjeux liés au RGPD, à la propriété intellectuelle, aux projets numériques et au droit de l'e-sport.
+          </p>
+          <div class="hero-badges">
+            <span class="hero-badge hero-badge--gold">Data Protection</span>
+            <span class="hero-badge">Propriété Intellectuelle</span>
+            <span class="hero-badge">Droit du Numérique</span>
+            <span class="hero-badge">E-Sport</span>
+            <span class="hero-badge">E-Commerce</span>
+          </div>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn--primary">Prendre contact</a>
+            <a href="/mediatheque" class="btn btn--outline">Médiathèque</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <!--
+              PHOTO DE ROBIN NINI
+              ═══════════════════
+              Remplacez le src ci-dessous par le chemin de la photo :
+              - En local : /images/robin-nini.jpg
+              - Ou une URL absolue vers la photo hébergée
+              
+              Format recommandé : portrait 3:4, 720×960px minimum, JPEG/WebP
+            -->
+            <img
+              src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAAAAAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAH0AfQDASIAAhEBAxEB/8QAHAABAAEFAQEAAAAAAAAAAAAAAAQCAwUGBwgB/8QAShAAAQMCBAMFBQYDBgIIBwAAAQACAwQRBRIhMQZBUQcTImFxFDKBkaEjQlKxwdEIFWIzcoKS4fAkojRDU3Oys8LxFiU2ZHWT0v/EABkBAQADAQEAAAAAAAAAAAAAAAABAgMEBf/EACgRAQEAAgICAgICAgIDAAAAAAABAhEDIRIxBEEiUTJhFEITI3GRof/aAAwDAQACEQMRAD8A76iIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiokljit3kjGX1GYgXUJ2PYSwuDsRphlNj9oLA+qDIIsU7ibCQ0uFYxzRzGyj1vGnDuHRZ63G6GnHR8zQfluhpnUXM8T7cOGqOYxUbn1pBsXMvl+dlgq3t6mFvYMHEg/HLKLX9GqvlFvGu0ovO0/bVxhUvvEaGmZ0ZBe/xcSs3hvbXiLYmtrqOOR/N1sl/kU8onwrtyLQKDtLjxBrTBTnObeAvDs3kNlt+FYzS4tCXQkslZo+J+jm/DmPNTLtWyxkERFKBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBEVipn7hma1xqTzKC8XBou4gDzWlcWdoVDgchpoqhneN1kc3xub5AfEb9VP4hxz+SUrn10pj71uWOWMXyH7xyk623Xn6txGjlzmSczOy+LmXPzkuJ8yLb8lFqZG3ycU4jxZVPp6asZg+HyOLXOJtNNru55157aD5LYsXwvgvgPh51ZidX7ZWubeMCQSSSO5WbfbzOi84YhiU5lcO+Ja4nQEi+u6hPmlmcS58jydL73HLVVWbFxBxtiuNVL3SVL443bRMdYMHQkbrAtgklk7x7C8nm4/uvsMgpyXMa0yficL29B1X0d5LIbjO8633ULSJVM/KcpiD3D7o1Wy4ZJK9gvDbyIWCoKGaQtzRkje2wC3/BuFcQq4rtjLNBbTKAscs5j7dGHHll6QHwvIzy5GA+TRf4HdWauF8UQLS1zT/T4T8itjf2e1jc1pXi++mYfVR5OCa2NpyvAH9LgPoqTmxrW/HyjXoZXsJ7uR8Tr3AzXAPxW08N8YV+E4hHJVTP7oOBD2AOya66XvYjcbHosFVYNU0AtUNmF9iWaj5K1H3jmEwv7wtNnZeXq1azKfTHLjv29O4DjlNj+FtraYgtuWuAN7H9lk15fwviHFMElbPhlXJTOaczmZ3Bjj5jYhdz4J42puJcMj7yZja0eGSE2DmkeQ3HmPitsctubLDTbURFZQREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBY/FcUpMNo5J6uZsUce7j16Acypz3ZWE9F507Se02plxuqpMLk7qKFxiMgF3ab5TyvzO/JQmTa92hdoEmI1ElJSTvfSOFgJbB3I320XJq6ufOLyjM87PvZwHmoM1W+SoL3Pc8k3uTclX4IzVSsa0HXy+qqvJ+kdlC+Yl4dmCylJw9WTM8MYaDz6rZMDwFr3B7wDl200K3XDsMZGBZgPkQufPl07OPg37c7i4RrnWaIo+t8t1mcO4JqO8b3ltf6bBdHo6Jmcm24tbks9S4dDlByWK5cueuvH42MatgXBtNTPY9wzvGpJW80VC2OzGsHmqqejDT4QLc1kaZlruI3WXeV7bzWM6BRNsLtBR2GQSN1iCnNF99ldDPDZWmGmVza/PgEMrS0sBHmtRx7s8jqc1RSEw1DdWubz9eq6cY7Dqo8kYcCCLq0/FTfl7eda2KalrXUuIxdxUN5kaPHUHmqMMxOpwKubPA4NDTqQbAj1G3qNl2Hi/g6k4ioXwvjyPaLxvaLFruq4bVwVWFVE2G1zHCaIkXI39DzBC6uPPbl5MNPSnBHE8HEuBteyRz54LMlD7Zr+dvz57rZF5Z7P+LJ+GeL6Z4JdTzvbDM3cFhNr/C9/mvUy68buOHKaoiIpVEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREGvcd4z/IeCcSr2uAkZHlj1t4joF44qqh9TVyyvOZ73Fzjte+5XpXt8mnj4IgZEHFjpyX2F7WbofqvL7hbnuq1aelyKNr3HS9/JbFw5h4dVh5aHHzWIoAx2g0IFtN1uPCkBEhc61gLKmfUa8c3k27DaTuYTmAueQWepIssea2qgUw+zA2WXafsQAF5mV29jCai/RxF0l76BZ+nYHBo1WJoG39Fm6SIgjU6rL3Wu+k6GGwNufVTY4gQGkDRUQAZRcXUnuw2W9twujGObLJcawAWsrgbcI0XGmiqABPmtdMLVOQnZW3xaXtZS2hfHsGU3S49ImbFPbyIXOO03hRuIUbcTp2AVFOfGR95nn6Lp72ePa6x9dTsmhkjkbmY9paRbcLHG3G7a5SZTTyzVUEpcJoybscMw+nwIXsOn/wCixa38DdfgF5Yx+F2C4tUwWzshkIsR7zf/AGK9Q4VIJcGopGnMHU8ZBve/hC9PHt5ec1UtERXZiIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiDU+0Z9I/gbFI6hwv7O8t8Nzex28140c+9ulvkvcHErM/D9cO6EgMDwQ4Ai2Urw7UNc2plBbls4iyhLI4TIGlxJ62W8cOy6lrTe5+a53SvsS0cyAt44Xebgi9yd1nyem3F7dIoR9mL7jkslHe4bbdYuidZjSTt8Fl4vHK0jay8zKdvXxvTI0l2MAO6zdE6zbnVYinbfkspTAjQ7KsW+mYpyS4EbKa5xAYbGyg0zLADoppALWm2xC3x9MMva812i+B9r3dpfTyVLHa67K3GPtCc1wToCr2s5E5p0X13ulW49ba6hXrXar62yvSKRyUGrbYHVZF7QFj6s3BA6rnzmm+FcF7WKR9FjzpmjwyMBdYeoK73wk9knBuDljszRRxNB62aB+i5H2x4c6anpp2A+JjoyfqFvPY1XS13ZpRGUH7F7oWk8wLfqSF3cF3i4fkTWTe0RFu5hERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERBjOIKZlTgVa2RzmtEL3GxsDZpOvkvDVTIRNITYuLives0LKiCSGQXZI0scOoIsV4d4uwc4JxZiOF2cfY6h8dzubE2PysgxlNbOeq6JwhTgBri3M4LntHGXzgfG66pwsBHTNaBsFjyXp08E3W0w+Fm1llaKYAam5WLt9mT1VArW0pDnm46DUlcNm3pS6blSkEXWZpgN7hc8bjFXI4ObFI0D3WAX+auSYzjEbbxQTBu9yN0mKfJ1WmsGaqQJGDw5rELjsHGONwnu3tl+I0+qy9JxdO8gTyi42HNW3pSY+TpheMuh1UfvQwklYfDcRNbGCHHXzWTqIHtpXPOgAvoo8tp8fH2tVXEVJQXdK/UcgsRP2iUxc1kDc1za99AtWx6ppos3eh7gNLN3K1DDOMWvxCVuF8Ny1xgAL3940EC9gQD5qcbll6M8cMe8nXoMcrK2O4Y8tOzgLKVHU1GZrakB19ngWt5FaSzjmqw5sDsQwmaCCoaHRzRkPY4HbXl8Vs9BjEWKsa+GzwdRYaqufXWRjN94+mI7RqP2nhoS5b91Jc+QK2ns5w2DCuz7CYKfVr4u+cbWu55Lj+dvgomMUvt2C1MDxq5ht67rOcKxdxwlhcZBBbTMFiun413K4vlTuMsiIutxCIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAuB9sfBFAeM5MdqiYoq6CKNuW9nTAuDibeQb813xc47XhHLTYTC6xIkfJY9AAqZ3WLXhkucleaDhj6Cu7mQe44tDuRst/4eYDTA397S4VvGcOZUxMlDB3jRc+io4Ynu90Ob+zNrLmyy8sXZjh4ZabYGkx3GvUKFIcs+ZwuBssrHYAGw21WRGEw1cGrPEegXN5adXjtq1RxOzDx3ccLqiXkxo/M8lhMY4u4ip66CnqJBSUz3jvW0TQ6YRn7zXP0P+i3B3D7aap7wQkWO6yNPR0spZ31LHI5nu5owSPmrzPGe4i8eWXUrFYTwoyv4bZiE2J1RfJI/upKvQysGxLdxrcaFYl2F1MURe5rmsaQWvvcHyB3+a6IYnSRZWxlota7liMUph3QjBJANymWcy7icOO4zV7SOD8QIaIpD4mm3qujyvE2Hlo0u2y5JhTjT4hcaNJXU6B/e0TQNbjks8fdX5MepWpYphEYqBMA11tmnktSZ2aUdRiftUddJTtF22jbZ+U7tvfb4Lqs9I2dpa4WPIqM3DA13iZ8Qpxtnouspqob8NpZ6OCkENoYGiNkZ1aANB66Kdh2EU1MHdzGIi4W8IspkFJGwKbFE1m3NLLnd1nuYzUYZ9KKaDus7n2ba53OqzeEvZJhFK6P3O6AHw0/RQcRbdoI62VXCs5qOHoXEWyvezfezyLro+NNWxy/K7xlZhERdrzxERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAXK+1BzpuJ6GAk5GU2Yj1cb/AJBdUXOu0ynyYthlXbwyRSQE+YII/MrLl/i6PjX/ALI5HxDjElLG5kAaDpy5dFDw6VkGLvLLhlQwSNvyJ5KnG4A+tc1x5qnFnNiqKCWOzQ5mrh8FzYzfTv5eptu1DU5mta866XW3YbIzKFz6hqBLCJW8tStswub7PxE2cBYLHLFrhdtmfHFNbM0G3VXoqGEjMAB6LE09QX2AO25KzVLKM2U7W3Wem89Lc1PYGxJWIr6bLGSRdbNkuzb1Wu8TVcVJQvNwMovolxTK1uRzIZGgkXBXQOFagy07Wk3C5tHEJC2aRxAPiHkt/wCD5YMhyyNJtyKvPcUy/jWyPAD3Am3NVNY12oslU1jXgkgZlhRigpKt9O4m7TYeam2Y3tjhjc50zgjAdtorgNgblRIKtsjLgq495Gm/VX6+lLLvVRsQeO5cd7aqngycz8LU7nCxD5G+vjNj8lHxKYMoZTfUNKp7Pcx4Mp8zi4d5JlJPLOdPzWvB/Kub5P8AGNnREXY4BERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAWA4ywQ45w7LFEL1EB76HqSAbj4i/0WfRRZuaWxyuN3HmzEMObiUDiG2mjFrt0v5rVqqjrKaljbPYgSEMueoXWOKqSnpOKsSjp48jM4dl5AkBxt8StExwsc1hde7Xh2UdLrjxmstPVzvlx7U4JO6npBHMLODbEei3LDZWGKNwNxay0MTAAEeHN4wN7m50Wx4RVsFLklNnGwB2smeO2fFnqabVHKGVJylwNtB1WWoK8ygEc9FgopxJI1zDct+R0WTopmNeHNba+tuhXPZp24ZbjYI6h/cG/pdanxRRPr6SVheQHDcLP1taympDLIQ1o891qlZxLFURPYxua19lVPlI0+txDEqOFsbpI2BuhcRe/wWZ4a4hfCG5XOMp0sGnVYipoJ8UqQ5kZOuizNDgdfSx5oaWUvFruaCtetMfK73G+fzGbEpqdk1S+ny2Lsp8Tv6fJZDGcObLC2eI2c0brXqXB6x7I55CY5CNQTz9FkHvrWU72udo0XAcsbu+2ky13ErB6t2jHE3C2EvzMBK0LCMVEuKPiPhBPhH5rcZ5+6ps19hdWx6mkcl33GH4mrhDTOgafFMCOllP7NC7/4TLXEkMqJGgHcbX+q0bi2sfLUNc1xysFyQba33HwW+dnEcjeD2Pl96WaR9wdCL7+Wy7OCdvO+RetNrREXU4hERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQaFxvwtW1GIOxbDoDU52Bs0LPfuNA4Dnpa430XI+JcFxOlY2trqKeipHZmNMzMhebbAHX4r0vJIyKN0kj2xxt1c55DQPUlc07XKzC8T4cggp8Sop6qObN3EdQx7y0tIvYEmw0WOeE/k6uPmy14VxSkf3jWyXFgLC2xCnxzPvfQcx68v3WBirXRSuY5rfs/DYbeQUxlcJ3v3BDQGuvsVWxONbFQ41JS1DGAl4v4iPRdCoJIpooXREE7F19yuQYfH7RX5blovqemq3fBK8MrjGx32bCC1t9zfVYcmO46eLPVZnjB0lRLTUsRIaQXOHUhajWe2YPWCAYe6Rslssl7s3W2Y1VxwmF0hAfKcuo3B39NlNa7vI4++HhyhtxyWWN8Z2315VicIwvEKps7/aIYxCL2BsDpf9FudLwbP7M2V2LSXcW3aBoAd/zWH7h7mjI6N4vs4WKylLOI6ZsdQGjlrIbW+a0lxra4Za/HP/4lzcPUdC4xnF5H3aSAWhxB+AWvy8K41XYraHE301Bk1YQMzj18gtmo5Inu7uKSIDmW6lZJkrIhlZqeqZZYz0p663uuaTU0uFY9T04fncHgG9gduq2usxIvoDHms46XOlvNa/xhKylx+nq2EF+xBG3JXHSsdO4vcXxss8AHQ3G3zss5Gdv01XH5HBsrJSQ9mrWN5gXuu3cJ0P8ALeEcLpDJ3hjp2eK1r3F/1XF8XppsU4gpaKkzPqp5BCADvYm+/lv/AKrvkMYhgjib7rGho9ALLu4p1t5vNe9K0RFs5xERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAVLntYxz3uDWNBc5x2AG5VS0btg4jbw92cYgGzd3VV7fZIANzm98j0bf5hTJu6HmrtQ7QcR434inlkne3DInuZSUoJDGsvo4jm47kn02CxnZ3hlTivGVPFSkM7tj5JHW+6Ba3xJAWHq4s7HWGo1C6b2F0TCcSqyPtHZYwf6Rqfr+Svnj9Ixv2xXETX01a4mEbaXPPnosVSzS90HB2oO3Irp3H3DbpGOqYGAtec2o2dzHxXJnGSCcsNwL2s5ul1zYz6royvflGfpK7PIGM1J97/AH0WzUNYKHIXO1IB6nT/AN/qtMoIzmMgY4NjaLE87qdSzMmlJkfblby+PxVMsWmOTY8Uxieqq43SH7KHWx0uRotswPG6eWMMmkADjpfb1XK8QrS4kh3ui5vzP/sp2CYk5jg+N93tFmgcvVZ5ccsaYctxydeeHyQvkppAW2Nj+y1utnxSseyJkJkkacosbWuLKKzHzHTxRh4AachtqT8fitowCelEUbw3X3jmO/Qrn8bi7JnjmtYFRVlJEJK2VsRLrE5iCCBzW4msp6Skc5kgkky3sFiaquZHC50jbcr3usFVVhMN2OtcEstYX5EfloomO6XKYzUa/wATYm+WufMWh9nWcwtvYb6KRR4sIYX5yJI3NadNbC37LB4gJJJgHSDM8AWduNyAeo5KPRU1fiWK0eC4a1sk9ZJlu69mkbuPkBz6Lqxw604ss+7XRuyrBhiWPVXEE0DnxQ3jglcdO85m3Wx3XXVjeH8GhwDAKTDINW08YaXWF3u5k2WSXVJqacVu7sREUoEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBeXu3Li6PiLjX2CkkD6PCWmnDgbh8pN5CPIEBv+Fdj7YuL5+E+CHexPMddiLzTQyDeMWu9w8wNB5leVC0m51K34sftTK/Sy5t1u/Zjj8WE4p7NIQ0SaeRH7haWfkjC6ORskbi17TcEbgrW47mlJdPU8sEVbRljmiSKRtiORC4xxzwlU4TWOqYI+9pH7G1y09D+627s041ZilKMNrZA2piGl/vDqP96Le6/Do6ynfHIwOY8WIXLlg2xyeZoaxw0fdlrABvukX6KuSqcwnILXI35n4LdeL+z04a99VQxl0DtS38K0j2UskMT2uYSed8qy1+2sv6fJp+8DWFwaTrf9VfwusEclmSaDRoPMKG+lyPF3WJ38/QqLM4MmaWAeEDQck0bblT4ix7W3daxvrydfdZiHHZGus12jyDZptY/wCyudQ1jswJNwTZSm10uYEOLj7o0+ipcIvjyWOsnHYvZwHOvmYWm50Kw9VxIATEJC8N9y2tjzK059dO2M5pC0HmVGgbJPEC4usDd19yL9FXHCRbLltZ/wBrNRmnkLQ8AZb8rHcrsnYtw3JBhk/EdaAaiuvFAANGxA6uH94j/lXNuz7g8cYcRxUzi5tBTs72sdfV7b6NB6uNvSxXpenp4qWmjp4GCOKJoYxo2aALALbGfbDK/S4iIrKCIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICInXyQFheKeKsM4QwZ+I4nKWt92KJmskzvwtH67Dmtb4u7XsB4bz01I9uK17dO7hd9mw/1P/QXPovPvFXFmIcT4q+vxOd00tsrGN0ZE38LRyH1PNbYcVy7vpS5aUcb8aYnxrxEK7ECIoWju6enYbshbe9h1J5nn8lhe4srEzzK0jKB0PNTqV3f0wdazho4DquvCT1GVqHJDpso7mFqy7oxfZRpqe7TYK1xRKs0NTPR1UdTTSmKaI5mPbuCu+dn/ABxBxFRezVJbHWxDxx33/qHUfkuARtyvsVkqOoqaCqiq6SV0M8RzMe3cH9vJZ5YeUTLp6dqaFkzCC0OB5Fc84m7PmzZpqKIG2vd7Ef3T+izvZ9x1BxLTmlqMsNfC28kXJw/E3y8uS3p1G2Vl7Lkyw+q3xy/TzRU4FURtcxouB4SHCxHkRyWIlwV0TTmba+9xuvSOM8HUmKtLnN7qe1mzMGvxHMLQsZ4TqcKIFbCHwk2bMwXY79j5FYWXFtjZk5M7DmsDRkIHID7yvQU0cYMeWzgc2a97LfZeHKeYeJrmEjccwqoODaLK4B0h0sfNV8ov4VpMFM2atYABJra1tPJZ7COHqjEa5xiHiIyPJ0ABHJbhhvCFJA5riwuIGpcVu2G4W2MNa1rWtbsALKlz/S+PH+2A4gdifZr2f4LU4BURxTvqHsqe8ia8ThzcwzA66W0sVhKHt9xxhArMMw6oHMsD4z+ZW/dsOF952bskYLmgmjl+B8B/MLzfWwd3IS3Y6hejw4S4brhzv5XT0LhHbdw/WsaK+mqqCQ7kATM+Y1+i3nCcdwvHYe9wuvgq2jcRu8Q9W7j5LxtDVujcs1QV8rHtlhlfFI3Z7HFrh8QrXhl9Imb1/tui8xUvHPE9GQYcerwBydKXj5Outowjtox6kIbiFPTYjHzJb3T/AJt0+izvBlPSZnHdUWiYP2vcM4kGsqpJcMlPKdt2f523+oC3SkraWvpxPR1MVTCdnxPD2/MLK43H3FpZV9ERVSIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAixeO8SYRw1Re1YvXxUkZ90ON3PPRrRqfguNca9uM1fC+i4dZNQwPFnVTwBM8f0j7g89/RXxwuXpFsjo3GfadgfBwfTyP9txIDSkhdq0/1u2b6b+S4JxX2mcQ8TyPZV1r4KR21HTEsjA8+bvjdavJIZnuecxc43LnG5J6+qtCG589/VdWHHMWVytViZzhawA6BUtYM/i2X0RlquAAhbKrT42k6bJRuEWJd1ylZf4j/AEVwtIbcarH1Ehp8UpJXeFofYk7WKW67RpmnxakhUhocLK+yohlAMcrHehuhbrcLVRi6mHJKCNlJNmw5iL8h5q9JHnvdWY/HIDazW+7+6rrSVdBVVGHVkdXSzOhqInB7ZG6EFelOzzi2HivAhI7KysgsyojGwPJw/pP7hebHxWcVsPBXEs/C3EUFfHd0XuTxj77DuPUbjzCy5OPyi+OWnqHuQeSPooponxSxtkjeLOY4XBHordDXQ1tHDVU0glgmaHseNnA81korOC4a3aHi/ArKYmqoBmgGrojqWenUfksVDhbb7adBqF1drMpWGxbBfeqaRvm6MD6j9lycnHZ3i6+Ll/1yavTYcxjR4A0DRT4CxtXBC0aE5j6Db6lUSSMgY58jvs2AuPn5KRwzSy4lM+umhLIXECLNu4C5v6XP0XPhPLLTpzvjjayPF9AMT4IxWkcLmWifYeYBcPqAvKTmCpp+h3C9jzxiWKWO3hc3J9LLx1D4JXxnQtcW/Ikfovc+P3LHj5/tgaqBzJXaWIOoV2jnLHAX0WXqmBzQSAfUKwyigf8Adyny0XR4s9pcLg9lwrgFrqPFCYNnXHmpTbEK8QpcBa/RX8LxrEMErBU4fVy0kwPvRutf1Gx+Ktlt2qNI210sTK6rQduWIxQMFbhFPVuaLPdFIY3O8wLEX8luvDHarw3xM5sLah1BVE27qps0E9A7b52XnGOQtKpqaUyn2imf3dQBz91/kf3XPlw430vMq9iovPXZn2tVOFzswvGHySUTSGOa/V9N5t6t6j5L0HHIyWJskb2vY8BzXNNw4HYhcmeFwaS7VIiLNYREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBaN2gdp2H8GQupIQ2sxd7btpwfDFfZ0h5f3dz5DVQu1LtMZwnSnC8LkY/GZm77imafvEfiPIfE8r+bqurlmmknnlfNPK4ue97rucTuSea34+PfdUyy11E3HuIcQxzE5K/E6p1VVS/ecdGjkANgB0CxLXFzi46kq3ck3OpKus811RkvsHJXmsViM7c1KYdFaIMlgqTHor9l8y7qyFgM8ivklPHNGWSMD2nkVfy281Ttoo0lhajAowS6BxjPkVDM2KYebNneWjk7xBbQW5mnqsbFW00WLNiqQBfRpOwKzuEnq6W2l0Arqqjz1jWxl2zQLEjzUjLbW1iN1kGs8OityRX1A9VvMemaPoRryXxrLFVBpbfyQGxQdX7IeMvY6puAV8lqaod/wznH+zkP3fR35+q7hEwtXkKme5jgQTcHkV6O7N+NYuI+HxHWTAYjRgMlB3lbyePyPn6rl5+P8A2jXjy+m8NOiiYtjmF4BRGrxbEKehg2D5nhtz0HMnyCg4xNitVh00WESsopnCzZ5I+8IP93b5ry7xxTcTYNxG5+OVjq+Y+LPIS7O2/wBBcbAWHkuTTV3PiHiLg6smjnlx2Gkp3uDpY7FxmbvoG3LSfPdbJg/HnCVbG2OjxmnAHhHeNdED6ZwF5zwvF46iFrg5jXu3ta/zvdReI6oincx0xebe7e91E48Z3FrnllNX6euXEFoc0gg6gjYrxvW/YcRYrTnQwV00dv8AGSPoV23hXGsW4bdBJVCSo4ero45I5Ll3s+ZoIPk3XXpv1XHeN6b2PtGxx7CHQ1E/fMcNjcA3W/BfHJlnNxHkF2FWmaK9TSnu2vba402QvZcl0A9WGy9GSVz7WjmL99FdidYlp0srMzo8t2PcDf3SOS+MeLhwPko9LT0m/kqHsuFU03CqtcEKUMfKCOSQy62Kv1EehtsseTkeq3pMMTpH942vpR9vEPE0ffb+4Xd+xPjNmKYR/JKiYGWBveUpJ96Pmz/CdfQ+S4lTzXIBKn8P1cuBY5DWUxMfcTtnZb11H5j4rLPj85YtMtV60RWKOspsRooqyjmZNTztD43sNw5pV9ea6BERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAWm9pPHtPwPw+XsfG/FKoFtLE7Wx5yEfhH1Nh1WW4w4roeDOGqjGK+72x2ZFE02dNIfdYPW2p5AEryRxFxJiPFeOT4rik3eVExsANGxtGzGjkB/qtePDyquV0s1mJzVtXLU1Esk88zy+SSQ3c5x3JKiuPeOzElUaW2XwO1XZGO121ttVU13VWg/Uq41zS43UoXm2BvdSonKMyMW0+iutDm77K0E1moVWVWInH1UkeIKyFvLcc1QWq/lsqS3dSLYBCiYjhcWIw2PhlHuvCmu0GypaSDsq2SzVJdMbg2KzUU4w3EfC4aRyHmOl1suW4usRXYdFiVOY5fC4atcN2lWsJxKamqBhuIG0o/s5OUg/dMbcfxqb33GXdFe/NWCyxvZTSL7bK1JHputNKLMZtYHcrOcNY7VcP4zBiNK4Z4XeJh2e3m0+RCwuW11cjOV26jX1UvWOE4nS45glPiVA/PBOy4HNp5tPmDoVyrtiwH+Z4TUVzWWq8PHetNvfjOhHpf8ARYvso40/kWL/AMrrZLYdXOAzOOkUuwd5A7H4HkutcT4a2qopGujz3aRb8QI1H++YC83kw8MtOjG7jyHQV7qGvEdy+P7upIA+ZW3VccddhwmLbkt3AP6rEcX8NnCcRZFTl04Nu5Lm2LvFbLY7EEgW9F9oa2rkg9kiqo6VzTYvcwOI1tobkWuHX9PNViz0l2XVEWN9lODukDZHRQmmeCL6scW2PwAXIe0Lg8YPilVFGD3brvg8m7hvw1C3fsFxRkOFV2BzSEzCV1TGXHV9w3P6btNvVbJ2oYF/MMAdVxMvNS+PTm3mP1+CiXVHmjDpLtdGeSkub4bqPKBS4w5rdGP8QCmFu466r1MLubc1mqinLzCqYGlpaOeypkFuSRmzt1KEiB92EK9fVR2eGUjYHUK+VaD5I3M0rE1LMjisw03Cg10WhIUZQiDDKQ5ZTvA2mMp+6LrBg5ZFlY2iegkjPMKmKa6d2Ocbtwl5wTFJ8lHUuzwSPPhikO7SeQd9D6ruq8aSVncl7too/A0fjdz+C7l2N8dTV9Mzh7FJS+djM1JI43LmjeMnqNx5XHJcnNxf7Rrhl9V1lERcjUREQEREBERAREQEREBERAREQEREBERAREQEREBES19OqDzp/EVjxq+KsPwJj/sqCDv3gHTvJNr+jQPmuQNdY2Wx9pmJjE+07iCqJ09sfE3+6zwD/wAK1YhrxcLsw6jG91JGoX23koHeSxHR1x0KrbiAHvtsrzKfauk0DyTJrodVYZWxO+8FeZURnZwVpZUdpEMhYbFTonhzVjmPaTuCpEbwLWKvKhM7pwGZmvMtVcUgIvdURyXO6qqIy2M1EQuW6vaOY6hWNpIs7ZVZdFFpqiOdgcw3Upp0SChzeit6qRoR5K25l/1UoUtOu6t1lDDX03dSjUateNC09Qqw2yuC6a30ekXDK6anl/l9eftR/Zy8pW/uswRcaarH1NLFWQ93ICLG7XN0LTyIKUNZIyb2SrI75ou1wGkjfxD9RyTG66qb2luZqTZUWsVJsHeitubuVdV9jd4NdV3ns14vbxJw+7Cq+TNX0TQLk+KSPYO9Rsfgea4IOSyeC4zVYHi9PiNI7LNA64B2cObT5EaLLk4/PHS2N1W6dqOENMgcWDNG8SscBfUbj4j6gLidS+eixSqlaC4RyPkaNBdhLs7NNPLTYrvPHeK0mN8Lx4pTkGGaPNZxtlI3a4jax0K4/UUjmyTNy3LHuIGUNu0nM0Achq3T+pedrXVdLO8LY3NhWMwYjQvu+wnYQbjS5set3ODT6FenqHEKXiLh6Ksgs6GpZq0/dOzmn0IIXkfheTu6BjXSE+yyviBOufL4mADpmy/Fy7X2TcQikxGbAJn/AGVSDLTknTO3wkf4gwn4KByfj/B3YBxXUUpaQxj88Z6sO3yUVjg+Jrl1Lt6wDvaCnxiJnigOSQjmw/sbLkmGyd5SAHcaLt+PlvHTHknauVtr6aKxex9FMf4m7KM5lnLoZrt/C1/RX2eJvVWI7Ojc3nZXIHeEKYBdlevlQM0RO6TDmjSXw6qUMHO3LJoslhxuwtPRRamPxnRXsPdZ2pWc9rMXGySqxNzH3DIXFoHxW1YTiNRguJ0mI0hyzUrxIwna45HyO3xWMELWVcrgPeN1JBzNspk97NvUvC/EdJxTgMOJUnhDvDJETcxPG7T+nUWWXXmngDi+XhHiNksj3HD6giOqZuMvJ4HVu/pcL0nDNHUQsmhkbJFI0OY9puHA6gg9F5vLx+FdGOW4rREWSwiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgL6z+0b/eH5r4l7ajcIPDnEvi4pxZziSTWTX//AGOWJ0B0cQVuPadhQwXtNx6ksQw1Tpmafdk8Y/8AEtTIYdwuudxioMrjo4Nd5g2Vslh+48ehCu9zGeq++zt5OKaoj93Ed2yD4BVNpmu9ydzT5hXxBbY3VwR20I+imYo2sCmrY9WPa/4r4K+opzaaNzfMhTozlNrqSxzXizgHA8t1eYfqo3+0amxlml1mqTEWEixuFipsEpqgEsaYX9W7KBJh2I4ec8d5mDm3f5KZlnj7hqX0y1bTzUNS6so2F1M/xPY3dh56dFPoMSjqhcEXWLwziFuYRTaEaa6K5iFCYScQw/3T4pIm7eo/ZWl+8Ua+q2EbX5IW+SxeFYrHVxjXxdFlhqN9FrLubiq0RrdLK6RordrOspFQ97XRW6qlbVRAXLJGHMx43aeqry+arF01sWqGrc5xp52hk7B4gNnD8Q8lOIuFDnpxO1pDskrNWPH3T+x5hV0tV3oMcjckzNHtv9R5FTjfqi7axvzVQOXRVHVfG+nzUoTafEZI8MqsPebwTi4B2a+2/odj8FZcGTUEVS57mPcwXcRrzOY+ejnn/AFYO2uoX2ieWCSmsDa8jBbcE3IP+IMHouTnw/2jXDL6YnA5mwYticLBq3JUMZbW7eRPQD5uIW30lXNh9VT1dM8tlpHtkYb822/Mtf8ANaPGRScZQeLwVDTCSTYa+6T8RmPqFstDJngLH38Ol/p/6nlckbPQHEDKbi7gZ0kQDoa6m7xnlcbfA6fBeY8PD6WqnppNHxPLSPiu39lmP+04NV4DO77WmBngB5xuPiHwdr/iXKeOKL+U9oNSALR1PjHrzW3BlrLTPObiwRv0ViQFSGuDm3VuVoAXewWoLiTdXG+FxHQqy05XeivuFnA9UiVUgu3ZW4Te4V212qy3wynkpQjVLL36q3TDLIpc7bjqorBaQKv2lJkb9qDyIVbLDRfHnwA9Fba+7lIvEXC692O8agsbwxXyWc25onuO43Mf5kfEdFyO4I0RkstPMyaF7o5Y3BzXtNi0g6ELPkwmeOk43VeukWq8AcYx8X8PiaQtbiFNZlVGOvJ4HR30NwtqXl2WXVdMuxERQkREQEREBERAREQEREBERAREQEREBERAREQeb/4kMMFNxlheJNb/ANNozG8/1RvI/JwXHDbovRH8S0DTw7gNRbxMq5Y7+RjB/wDSvO5K6uO/iyy9voX0bL4qgrxV9A1S7h95ArjRcaEXVohQJXA6sDlPpKmL3Xty+dlDs/k4fJVBshB2KvEMx43AmNzT0UOpqMRpvEIg5o8rq3DLNHveyyMFSHiz1b2hhDWYdiDu7rqfuJeUjdCrgir8Jb3tPJ7ZSdRuB6LJ1eC02IMNvC+2hCxBpcWwJ5fGDPTjUluot5jksrLjd3/2vO0WSqibP7ZSeEE3kj6ea2nCsQbV0411tstekFFirTLBlgqDu3YFRsPqJcOre6fcDpdMcvG/1Szbe/qqXN5qijnbPECDe6v7aFdLNbt1TkdFU4L5qFKH1pVqqp3yhssBDaiPVp5Ec2nyP0VYNlWCmkvlFWNqYidWSNNnMdu09CpDm3NwFCnp3CUVNPYTN0LdhIOh8+hUmnnbURB7TbkQdweYPmk/sVnb9QrD3Oje2aMXfGcwbe1/L/fkrxKt380s3NEYLiqNsDoK2nLZWRuD29LA/qGt+a2OOTPUd5G+8VS0SNf+K9wT8SSVhsTpTU0U0FyS1udl7Wtp4R6EX+Kv8Lzms4dhzXMlM50Dr7m2o+AGVeXlj45WV0y7m2wYXjr8Dx6kxSIuJidme0D32O95vyJWT7Y6eN8tHitOQ+O4c14+8x2oPyIWBd3TJCGtOUbf79LKU/EP5zwjXYNM/NLQawZtzC7Yf4Tp6EJLq7LNsTRSd5AD1CuuaCFisEmL6VoJ1boQsv1XqTuOZGLfErpF4m+S+Obruqm6xEIh9Bs1WJfevsrzduqjy6GxUitxzR5t1EOj1JYQQQos7+6fYDM47AKtTF+R+WENAuXX+AHNR6d+Z9zsr0LAWEvIc925G3oFFBLKks5BBkI3XuqhqrELgDbqqxIZjaLRvN/7KdiXh+KYhhVWZsMraijm0DpIXlpte9j19CvSfAvEg4o4Upq17mmrZ9lUgaWkG5tyuLH4rzO0NjjsBZv5rZOCeMJ+D8aFUA6SjmsypgBtnbyI/qHL4jmsObj8517Xwy09LItP4P7R8N4wxOooaakqKWWKPvW98WnvG3sbWOhFx81uC8643G6reXYiIoSIiICIiAiIgIiICIiAiIgIiICIiAiIg43/ABJ//RmD/wD5A/8AlOXm9ejf4lnEcI4Ky2jq9xPwiP7rzkF0cfpnl7fQqgVSFUtVH1VtdppsqOS+tJHJSL7NDcq+2ysMdfQq8wgjdaRVJjAKvNjBUVhym/JS435ldC/C4ssFMY9QmkKRGdlaIY7FeHYau89JaCo300DvUfqtQqxLDPkmaWSxmzgV0lh0WI4gwRuIwGWOzZ2DQ9fIrHl4tzeK+OX7QMBr7tDCbrZ43h7fNc5oJn0tSWPBa5psQVulBVd5GNVPDnuIymqym/qqXDTey+sOYXX3TZdCi1zVWl18dobo03uoSqa5WZ2uhkNTE0kkfaMH3h1HmPqrtuf5Kph1PRB9jlbNEHscHNcLgjmqTa5UdwFFMZBpTyHxD8Djz9D+fqpZtZII1Sx7o80X9tHqy452II+IJHxWMwD/AIbiKamjBbDXsEsIfuddvLc39FmD1WHqx7BiUNSwECN5naGNu4tI+2b/AJRm/wAy5vkYdeTTjv02CUSZ2iSLuzoBY3B0/wBAsZXzPoJYsRiBIZdsgH3mHQj5fkFmquV0oDpL5Ccwc3a9hf6ucsfVU4moJI9x59FxtmDwuYR4lPE12ZhfmaRzB1BWxDVq0fDZXQYsYXaFvhHot0gfmZfdehwZbxc+c1VbhdGbOC+7hGi11sooGh6FRp7iTdSMwUaoOtwoFDn2YTzCwH84idWuild3dyAHHa3TyWXMpc50TLF256NHUrD1VDSx1jqhze9kJuG/cB6nr+Szz39LTX22CE5WAKNVyNikEjiAALElUwzufExoeLuF3P8A2VOLxB1Bdv3HA/VW+kPtKXVUni0jP3fxeqyBkcw+LKyNvO6xuEvz5tdtApsrGyOAcfA3ZvUpPQvCra4eBpfbY2sPmrUkr5J+7adW6vcNmDoPNRvaO8q3BgvHCLm3M8grtR/w2HuZ/wBZIbE9XFTsbN2e4+zAuLaHFJXOZStkMclhf7Jwyk+fX4L09S1VPXUsdTSzxzwSjMySN12uHUFeRoWspqRrXGwY0XK3XgntLquEMLq6MUTayOZ4kha+UsEbtnaAE2OnTULn5uK59z20wy109FIsLwhj0nEvC1Hi0tMKZ9QHXjBJAs4tuCeRss0uCzV1W/sREUAiIgIiICIiAiIgIiICIiAiIgIiIOOfxKNvwVhDumIH/wApy82hepf4g6F1X2WPna25o6yGU+QOZhP/ADBeWl0cfpS+1QX0eq+BfRstYzVXsjTovgVQ+imC5G4FSGi+qjM3UiNwtZXiq8xo+avtuOasN0KvsWkQkxvBGqkMKiMIKkMJHopEphIKuixarMZvsroVohpvFdEKWuiqGNsJRqR1CuYNWEgAlZ7GqMVmGyxFt9Lt8iNitJw+YxS2PIrly/DP/wAtJ3i6DTy3Ck7j0WGoKjMwG6ysbwRe668b0zVOZ0Kte7upAIOitvbYHmEFIIP3tF9A2VnMQVdY8EILhaHtLXAOaRYg81Fhc6llFLISWEXicdyOnqPyUoFUVVO2pgLCS1wOZrhu1w2KAVExCA1FK5rP7RvjYfMfvsfIq5TTOkY5kgDZo/C9vn1HkVW6xN+aiyWE6feHq5lbhLoA0Xp7WaL2a03s3XcgueD/AHQpcNnjKBre1vXRa5Q1H8q4ta2RxbTVdwSXWDM25t1/dbE5hjqzmuA8fI8/rdeblPG6dMu5tpONQmlxxkzRYOdr8f8AZW0UEmeEHyWJ4vgPctmA1Bzf7+qkYHP3tHGb8l0fHvuMuSfbMg20X3kqd0XYyRi8BxF767KPUPFjm58gdT+yual0jdiDy5hWnQ3KqlBlmeR3bAGMvcgaXUaZhc022HMqbUZY3BobneeQ5Dz6KHLL4TYhzhtbYfuq0SKNgbRgEeIHVSakd5h0w55CoNA4+yyAnY3U2B4fTP56FII+CtPsV76lXcQqBTwuIPi2VjBJM1MQDbKbKxK72rHGwnVjDe3VRvoZDDoO6p2NdmD3nO6yuTyB1S0u8TY9Q38TuQVZqGtY45dzZvmotHNnY+rk1JcWsaP0U/0MgwPLRnsX725D/VXmFjXWHidzKgQyvnALXaO3I/RTI2tjbyCtsbtwb2kYrwqI6R1q3DGuuad2hYCdSx3LrY6L0BheKUmM4XBiFDKJqaduZjvzBHIjYheTW3cbnwjzWz8GcaYhwhiWeFxnopT9vSl1mv8AMdHefzXNy8Pl3j7aY566r0six+C41QcQYXFiGHTiaCT/ADMPNrhyI6LILg1puIiICIiAiIgIiICIiAiIgIiICIiDBcbYOcf4FxrC2tzSVNJI2Mf1gZm/UBeJ+eosei96g2N+i8Ydo+AjhvtExnDWttEyoMsX/dv8bfo63wW3HfpTJrQX0KkJZbRRc5qoKzd42KqbMRu26tKheb5q606XCjtqIz1Cvsew7OC0iqS06bq802+KjttbXX0V2N7epHqFaIS2HyUhnuqLE4W3CkMcLg3VkJLfI+avNcozCLjVXhZWgrcA4bXWgYrSOw7GJY/uOOdh8it+DtVr/F1EJKFlUweKF1j/AHT/AK/msebHeO/0vhe9LWEVF2gErYIn3C0vCaizrEraqaS7QVPHluIymqyLHK9cEKGx55K6yTVbRUljsbj6KwCWHa6mtLXiysSx2CD7HLdXmkEa7LHkZTpdSIZeR3USimshfmFTC28sYsWj77eY9eY/1RkjZYmyMdma4XBClg3GigSMFHUFwH/DzO1/oef0P5+qkYviKmc+iFQwfaQOzC4WwQVQxHCqasaXOdLHnJO5cNHH4uDlDnY2WJ8Tho4EFQ+EZ+7grcMebPp5DIwcy0jX4Cw/zLj58dXya8d+kvG4e/w4WBcC3lzP+7LDcNSkRCM8jZbHLF3lBJGL6NNrLU8Gk7qvliNhldt5KnDdZLZzptzTovvIq3Gbt0Vd9CV6DnRKhwjdn25FWTK97PD4G/icNfgFenJ1vtdRXHLrdUqUWdpsQNBubm5J6lRJBbZS533F7KO/Vh8lWpfKJ3ikaDuFJw+TM2UdFAgfkqAepspGHOs+cHkSkpYs4RMY5p4xyNwvtE8OxqSYnQm11Gu6CobOwE5gQ4BfKUlsjgNRa/xWcv0tr7TMQqXtfIxrtb5G25D9z+SvzObR4da/9m3I3zcVj2ND8Qhj3DDmd5lVYnMZqlkDNcup9Srb91GmZw21PhsZOhI3KkRyE3cG5idr6BRaeM92DKfdFgCpLZmDQa20V4qvszuF3uAHkrrS21t1DdUtZq5wA8yq2VLC24JspGz8KcU4hwpira2hdmY7wzQOcQyZvQ+fQ7heiOGuJsP4pwttZQSa7SQuIzxO5gj9divKkc7pAbMcGjmRe6k0tTU01QyenmdBMwgtex5a5p8rLLk4Zn3Pa+OenrpFr/BXE0PFPDVPWteDUsaI6lnNsgGunQ7j1WwLzrLLquiXYiIoBERAREQEREBERAREQEREBed/4lMCMON4Rj0bfBVQupZT/Ww5m/8AK4/JeiFpPa7w0eJ+zbEaeJmeqpAKyADcuZckD1bmCtjdVF9PIC+jdfBY6hCupiucl8sreZw80E1t2lW2hc7tpXzubbGyp79v4SvoqGk7KejStveN2cVea6YDfT1VpswtsFIilv0VohU0znZ30V9ntn4/ogfbmrjX8rq+hehFUfvhS2Olb7z2qNG8tdupbZBINWgq0Qr9qyDxPCoNdDJ4DJYcxl3+a+ezRv11HqqJcNbIPCbHyU9oYvF8EZEPb6BtmjWWNvT8QH5hXcOnzwjVS4jUUT8rrlqolo4m3qaUZBu+McvMfsqTHV3E72lxv9Fea4O3WPik0Flfa8K8qExriCCFeuJGnTVQGSjbmrzJNVMoTsLReyjCcB1jYFTswkZY7rGVcRY4kKKRkopQ4K65jJonRyAOa8WIPMLDU1UQ6xWTiluN1Muz0sND43GmkJc5guxx++39+qxbX/y/i2kqRfu6r7F4Btcna/lfKfgs3URGoiGUhsjDmYfPofI7LB4zF7VhTnsaQ+M57HdpB1Cy5cd42LY3VbLkDHyx3uBb5dfyWmVEZouJ5G2sHHT5rdWVDK+khrWFp76NrjlFhfn8jcfBavxTB3dbS1bdnaErixurK3s6ZundeNXL+SiUT+8gaeoUsaA6r045Uaa+qiPcL2KlTusHFY0y3cdfJVqYtzHQ35KIXaG6vVDt7Kw1uawHNZ2r4xbjBdUsHmsxw3hsuL4s2hp7d5VSiNpOwudT6AXPwXUOzfs6pG0lHjWJUzayasaXQxSNzMiYDYEjmTvrsLLfMT4awTD+IaWsw/DoIK+OF3eGFgaDmtuBpfQ67rhz+VMJdR3YfEudlt9vnBvB2EYAyWmw6Njog6xnfYySdST6302C1rtF7Lf57xFTVeAwUlHJJE4VTnOyNcbjIbAe8Re/wXRsNjZG0OdHq7U6LH1vEWC4bX99iOJU9OMoOWR3i+Q1+i48OTLylnt38nFh46vqPM3E3B+M8E4m2PF6YM7xrnRysdmjk9D18t1gsOljNY98ozEeIu812rtg4twXjDhqHDsJmM9THVNlEjo3Ma1ga4GxPW4XJ6XAHRxkFwOYa5SvU4vPKdx4/LMcbqPsU0lY4kXZENNNyr+QXy3a0f3rlX2UTo2huTQDlsrracdAV1SOdRDHE03sL9bXP1UsFg++PiFZEFuXyVxpDdHNBCtOhcDHDVuU+mhVbXciPUEK21gAzRO35KtrtbO0UobLwVxlUcGYu6qii7+knaGVEN7XaDfMP6hrb1IXpZjg9jXt91wBHoV5CktlOtgdCvUXBWLtxzgzDK4StkkdA1ktjtI0WcD0Nx9Vw/Jx1rJtxX6Z1ERcbYREQEREBERAREQEREBERAXz1AI6HmvqIPG/abwoeD+Pa/DmMLaSR3tFKesTySB8DdvwWpleoe3ng08Q8HNxekiz12D3kIA1fAffHwsHfAry8dQurC7jHKar5bRMqq2TktEKDGF9EY6KsBfQACpkRtS1iuNaRzQFXG2KtIhdp2l1xe/RX2tN1YjfkcMvJXg5xVoL7QbDVX4mnqorGuJ1KlRmwsrISogbDVXgS0a6qK2QtGuiodUEmzdVbZpkgBI2x2KsvpMusZt5dUpg7QuOikv20KmIYGdpppy3Zp1CqZJfmrmLkPp2yDR7HWNuhWMjm5aqluqlNkqMh3V6GqDhuFj3u7yM2OoUaGpLH5TdV8tLabCJyLEJJK2ZhB3WPjmzC1wqiTyKvtXSy8mOWyn005IF/moEx6lVU8mtgVWXtLMxzaWurNXGA7vP+rks2QdDsD8dvko4mtfVX4pRNG5jvE1wsR5K+0K+GHvZh09G8uPsc5aL/hOoA9BmJ9VZ4jhMmBPcQM1PID8Lq5g0ho+IMr7F07O6JP3nNN22/vafAFTsTpM9FVU7fEHxksJ3Olx+nzXn5TxysdEu4xOEyZqZvPRZJtrFYTApM1I2/oVmgdCLL0MLuOaolSfC619Fh3uyuPqstMSWu9Vh5g57iGtJ15KKmLcs/RSsAoXYtjVLQi9ppAHEcm8z8rqLHh8sjrkhoKzeBOqMErfbKOUNqA0ta9zQct9yB1WGeOeU/Ftx5Y438nomhrKTDKSN8tRHS08DQAXSBrQ0DTn0Wr4h2p4JQTVNVE52J1kjvBHGCGgDa7z+l1ymodNXzmetqJKmQ/ekcSjadrR4QAVz8fwJP511cnzrf4TTM472jcUcQZo3VL6OmdtBSAxtt5n3j8StXEVQ5xJJBOpJ3WQbP3D8r/d5FSQWPbcAOC78OPHGaxcOXJll3kxsdI46ult6KRHQ2F2zO9FfdAxwJboVHcJaZ2YAubzCvrSiQxvdmzyT6qstY4Xyg/mvkcjJogRqqHB0erTcdFZD5duoa6/kd0IDwQR9FTlZMDffnZQJn1NG4uYe9j/Cdwq0SntdCS4Xcw7r73thcm7TsenkVYpsRiqW2a6zubTyV2wF9BlO45fBRP6FzNp1at87IeKZcF4tjwuWS9DijhEQTo2X7jh6+6fUdFz0uMdxu1ZThsPm4lwpkJPeOrIctuveNVOSS42VbHq7etEX13vuttcr4vKdQiIgIiICIiAiIgIiICIiAiIg+Foc0tc0OaRYgi4I6FeRu1fgV3BHF8kdPG7+V1t56R3Jov4o79WnT0IXrpaJ2y4NTYt2W4tJPTmWagj9rgcPeY5pFyPLKTccwr4ZeNVs3HkdEOi+LrZKk2XxFKH26qB81QFUNFKFwX5nVSYDdu+yiXNlWx9joVaUZBrwBqqxOG81Da+6u3AFzsrCQZ3PFgCr9Iwl13bKLTkySWaNFkAWxjXRTEJzXNDbXsvucAaOChCpGwYXK42Qn3g0K20LGI0+elmLSCS3QA9Nf0WsiQjmtxszLdzR8lhccw6SWdtRSxZw4BrmsGt+tlnyS63F8P0xsU5Gh1CVbGXD2G1+SytPwNxJUtBiw8EEf9vH+WZZKHs34ombkfhhafORun1XL/z4erXTOHO9yNWp6nKbFTRN4bgrYYeyXid7iDRRgciZ2j9VkI+ybiJjCJKeLQ7983UKuPycJ1am/Gzv00qSoDxbmEhlsVt9T2Y8RNBDcPLwBe7ZGHXpuo8XZzxA3+0w2paegDT+qt/kcf7R/j8n6a8+XZXKaYh9rrZWdnGOSEXopQOtxcq9F2b42agR+xPZc2BfYBT/AJXHPs/xuS/TAVJc0RVjCQYnBxcBqANb/LMPitnmhMzmvZZo3seQOtvrb4LYsK7MakgNr5PCRazR+q3fBuEMKpm5DTB7mDLeTxWC4+b5eOV/GOjj+HlJ+VcQwDg/FKmom7qKOKB0jix80gY219Brv8Fs7OzbHJm5aerweWQ7RmuDXH/MB+a7LFhsNOQ1rAG8j+H/AEVyTD45BkfFFKw6Fr2ggqmPzuSdaaX4WF+3nPHuEOIeHnf/ADjDp6VjjYPLfs3ejxcH5rENgANiCCvStRR4nhFI92EyxzUbge8w6rBlgeOgvq34aeS0Wp4V4a40qZYMDA4d4hYCXYVUu+xmPMxO5fD5BdnD8zHPrLpycvxcsJudxycQgbBVta4HS6yuLYLiGA4g+hxKkkpalmpjkGtuoOxHmFDDgeWq9Cavbi9LLZXMNiNFdZUgBVFgcNV9FOw8labHxz2StIsrIEsDiYzmb+EqUImt5L6Wt5JoURVccuh+zf0Kul7g2xFwrL4GPGrQVa7iWL+ykNuh1TdQqBAlJhOV3Nh2crrZs+12uG7SrD/tABMNRs5u4VVnDezjyP4kH19wc4HqFSXBw016K5cFl+qsHwO/pP0SiBXYcHnvYCY5BqC1R6PFpIZO4qxld+LkVlJD57rGVLI6gujkADuRWdn3ExkHPDm+F3h5LI8J1xoeMcImzWLK2F3/ADgFak2aWhdkLs8fJbFwnA7EuNMEpogXGethAA6ZwT9AVW5blWk7eyCLOI6GyITdxPU3ReY6RERAREQEREBERAREQEREBERAVueCKqppaeeNssMzDG9jhcOaRYg+oKuIg8gdqvAkfAnFwoKOSWSgqYhUUzpBq0XIcy/PKRv5haSNF1j+IvieHEuNabB4CHNwiEtkcP8AtXkOI+ADfiSuSxyd40nmN11YXrtlZ2runJU7L7daKqhdfQqQbr6pQqCqaeatr6HWUwSGv53VecyEMCih2+qqa+ymVDPwRx08Q8YFxuqg+C+r7rDtqXX11V5k7j7rLFXlGWbKy3h+aCWNrvE8X6LGhkkurnkDmFIEDWRXaLk9eamVCRLiMTPCAXu+iQSzzOBsGMHIBUUtGxrs0mr9/RX6qURRFrdHOVkK6epD5ZAPdZz5raOEO0d+EVraauD6rD3Gz2E3dH/U0/pzWo0URYx+bZ41svk0NJDldnDA3fqVTPDHkx1k0w5MuO7xr042qwl1NT1LKunENSA6F5kDRJfa11KMIJJDdvJeWRiYnLYox9mwWHkFvvCnaXieDwso6xprqJmjWuNpGDo136H6Lys/gWTeF29LD50t1lNOwz05sS0Aeo3XxuHBzA57W7bBR8C4hoOJacyYZUh7gPHG+wkj8i3p57LIvbJG3Vp0OwP1Xn3C43Vjtme5uVbhpIWM0FwNmkbKt8bGtuYwB1topjIGvs5256K4KdjpbDQdeqtMFfNicrpJzEBZp2INrqXHRMZHqxtsvzWQipIWPL8utvvK4S0tIA1G6mYRW8m/TDwUrxIQBlDjrbmVkY6YsisRboQFcaxoN3m9+SqfJc2vYBTMZFbnajNYDmbYEg2suedoXBzK+mFZS3hq4DnjlYbEEajUahdGe5gLXbfFY/Ei2aBzXEW6qlml8a5dhXaRgvEWEHhrtKgc2opzlgxRrPEP6iRq13mNDzC0/ivhObh2VlTDVQ4ng9SbU2I07g6N99mvt7rvoeS2TjPhOCoY+WOMZ9Tcbrl73Yhgxmp6WokjZN4ZIgbskHRzTofiF28HycsHNzfGxy7jItNjZVB5GyzHF3C9VwZxA3Dqy5p6iNstLPbQggXYfMHT5LDlmXcL2sMplNx5NmrozE6Kr3RsqL22Vcbha26uqAi9iV8LiHWVLxp4dxqFTm2dr0KmIVuAIN1aPgBF/CqieuityatOqqlTmAJ105/urb3lu+o6ql/hF91Q495FYG36KuxQZY3Ai9ioM4uL325qqWnkzE72VlwkEbmuGipUxEleXixN11X+Hfh6TE+NZcXlYTTYTEXNcdu9eC1o+AzH5LQOHuFsV4uxuPC8HpTPO7VzjoyJvNz3fdH+xdet+A+DKPgXhWHCKV/fSX7yonIsZpDu63IaAAcgFy8ueumuEbIiIuVsIiICIiAiIgIiICIiAiIgIiIC+L6iDzH/ABE8GOwviuPiSnBNLi2kv9E7Rr8HNAPqCuPxjK64XsHtmwE492W4oyNuaaiDa2MW1Pdm7h/lLl5AIDSbclvh3FKuXuEUZkpbLbkd1KWsu2dj4CqgVSvg0VhcvdfNlSDqvt0H2/RVt1Ktg6KphsVMQlxgaXU2INDfNY6N3mpTZNFpEJbXZyANuamNIA81j4TZShKBturRCQZmsYT/ALKsNHeP76U2HIeSsvlaw5n6u5BW2slq3XecrBsAp2Ls+I3+zgCsxUE1S7PKT8VNgp4ohoASpAIubKNfs2+0tLHTssACeqktytaSo/eEBO80V0JENVLS1DJqeZ8UjdWvY4tcPiFtWH9smP0LWU1RFBiOZ7WNlmBD2663Lfe+K0qSSzT1KsQRl8r5bX7oFrfNx/Yfms8+PHk6yi+GeWHqvQ/CHaZgnEQZTPn9hxAmwgmd4XH+l2x9NCt0D8oAJuR5LyHHRHJmdJkO637hbtSrMCojRYvK7EIGC0L2u+0b/SSdx9QvP5fia7wdnH8iXrJ372hhAN1akrY7kXAP5LkkHbNhM3gcyeA9XgEfMLGYl2txRVD2sgeWaEPuLHzC47hnj7jsxuF727CMSaJXXc2w0Fyqn4lEGFxeA5cBPa0yZ3h0uefJTqTtBbO4OdNr6qvjk03hft2V1aJXZg+1uStyVjHNIJu4bLQcP4m9qjbZ+6zMdcBHdzt9AqWLzX0qxx8YpnXsDb5rW+COB4OJuLv5hW5W4bhsjXyMO8z73az00ufLTmr2KVbqtzY4wZJHnKxg1Ljyst6wilj4dwGmgFRE17jnndue8O/y2+C04sN1jz5+OOl/ta4dpuKODZ4nBvtMQ7yF/NrgvMeF4k6Z76Gqs2qhu3X7wH6rvfFPF0fs0tPBKHnKQADzXmXiCQMxySWKTLIH5g9vIr0OPO8deXlj5Rtrxa/JUXtr0UXCMUbilIc9m1Eekjf1V9xsSF6Mss3HPr6Xswd4rXVVPTPq6o08Vs72lwBPRRqKpjjxSSnqHZe+YDCSdLgm7fU7qeY2NxD2qGQgtsxu99xt8zf0WWfN7ki2OCw+mkAe1zgJWdNWkeqsG9rEWKpqsbbK0upI3y2IZZrcpbYm51XyWpayMPkszQC1+mgVePLK22pykihwvcKI8OZqFblxiIOORpcRpfYKHJiUsos1jWD5lXucV1U11R4T5LYOBuAcV7QMVMVL/wANh8Lh7TWubdsf9LfxPPT4mwUjs37McT49r2VFQJaXBInfbVRFu8tuyPqep2HrovU2E4TQ4HhcGG4bSx0tJTtyxxMGg8/MnmTqVzcnLrqNccP2icNcMYVwlg0eGYRStggbq5x1fK78T3feP+xZZdEXI1EREBERAREQEREBERAREQEREBERAREQUTQx1EEkMzA+KVpY9p2c0ixHyK8T8ecLzcHcZYhg0lyyB94Xn78R1Y75WHqCvba4j/EnwzT1HD9BxI1zI6mklFJJc2Msb7kAdS0gn0JV8Lq6VsebGixL3bBIau8pa7Y7Horc8lzlGwVELLuur71eka67ZK/VfOSoa6+nRfb7rfbNVdFSl0QqCqB0VsHVVgqYLrHWV+N+qjN1V1uqvEJzJhfQK4JXbMFz1UaJimRAAXAV4DIMxzP1KlNIAsArQvZVhzWi5OqlC6wHmqnSNYDr8lFdUHZl+ipYxx1cbpsSO9Lyqi8N1JVr3Rorb3iMZibk6AcyVIuuc57gxv8AaP0HkOqvPmbBE2GMaN0+PVWo2mniLnkGaTe3IdFS2Im7jqUFieaV1m3sSrPsj5LF71kYqK93vOp5K4ykzki4BTx2bYk0PiDWndVxYCxtWyqqJLxw+It6nkFmmQQwHM43coWI1Ycwxs0Ci4TXaZb9MNWYOK6tfUg5Gv1sOqohwSpieHwykgG+Uki6zsLB7NlIVTX90CHajkVT/iwvuJmVnplcIx/C6KFoqKytwuVnvCWjFVGf7r2Fp+YWUPaLwrBE/wBor67EpraNp4PZ2HyzPJP0WjVEveSmMbFYmrwfMC9osVyZfGnuOjH5Gcmtt2l7V5S57MOpo8OjPhBhbmlI85Dr8rKEeOKx7zI41U7jrd5sPzWgTUr4TqqYqqeA3jle30KpjrHqxFty723LEuLcYrYHRNDYIjuGnU+pWo1LpXPJedVfZi07xlljbN52sfonttM4/aUrvg//AEV74ZeqrPKeygrJaeRtTA608PvD8bVu8FTDiVC2qgOh3HMHotHM1FmbJEJYXt8g4FfabE6ihdKKOVzI5N2kXC04+Tw6vcVuO24T0sdXCY5W3G972IPUFQZXUdEWOnxCZz2i1u9LrjoQFrUtdV1FxJUSuB5XsFbazqApvLL6hMP7bBUcRgktpYf8b/2WPkrZZ3ZpXkn/AH8lGjicRtp8lufBXZjxDxtM12HUZZR3s+tnBZC30O7z5Nv8FFzyvdJjPpq0WeV7Wsa5znENaGjc9AOZXcOzfsHnrDFivGEb6en0dHh17SSf94fuj+kannZdL4D7JsA4GaypjZ7fitvFWztF2+UbdmD5nzW9LHLk+ovMVunp4aWnjp6eJkMMTQxkcbQ1rGjYADYK4iLJYREQEREBERAREQEREBERAREQEREBERAREQF54/igxGpFdgGGiS1L3MtSWdX5stz6D8yiK2PtF9PPx3UiFoy3RFpj7Vq47RhsvrSS0Eoi1ntVUF8RFKv2KoFEUwVtUiMoivFUyPQKSzRtwiLSCu/hVAGY66oilC+xotturgAAJRFItSEjbqrNB9tNLK/xOZo3oERR9i8XF8hJUjMWgAIimIW5KiQbFfO/kaBYoiC2+RxbclQ8xfMb8iiKtWjKN0jCj1ZIuERTUREjaPamqdK0d0URRCsLXRM6LBVEbQ/QIi5uVpgppDkrIiOTx+a2/FsHo4a6VjI7Brhb4hEXFn6dXH7TcJwailaBJCHA9VlKzgzBpKd8jad0Tmi943W+iIsd1vlIzXY/2U8PccS8QR4s6tAoDCITBMGEZs976G/uhdFpf4buCs7r1GLm3/3Lf/4RF043py5e2fw3sL4EwKWOoGFvxCUG7TXSmVoP93Rp+IW8sY2ONsbGtYxgyta0WDR0AGwRE2hUiIoBERAREQEREBERB//Z"
+              alt="Robin Nini — Avocat, Senior Associate chez August Debouzy"
+              class="portrait-img"
+              width="360"
+              height="480"
+              loading="eager"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <div class="portrait-placeholder" style="display:none;">
+              <span class="initials">RN</span>
+              <span class="photo-note">Photo à ajouter</span>
+            </div>
+          </div>
+          <a href="https://www.august-debouzy.com/en/team/1915-robin-nini" class="hero-firm-link" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Profil sur August Debouzy
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PROFIL ======== -->
+    <section class="section" id="profil">
+      <p class="section-eyebrow">À propos</p>
+      <h2 class="section-title">Profil</h2>
+
+      <div class="about-grid animate-on-scroll">
+        <div class="about-text">
+          <p>
+            Au sein de l'équipe <strong>Technologies, Propriété Intellectuelle et Média</strong> d'August Debouzy,
+            j'accompagne en conseil et en contentieux des clients français et internationaux
+            sur les problématiques liées à la <strong>protection des données à caractère personnel</strong>.
+          </p>
+          <p>
+            J'ai également développé de solides compétences en matière de <strong>projets numériques,
+            publicité et médias</strong>, afin d'offrir une approche transversale adaptée aux enjeux de mes clients.
+            J'interviens dans des secteurs variés en proposant des audits de conformité approfondis en matière
+            de protection des données.
+          </p>
+          <p>
+            Doté d'une expérience significative en <strong>e-commerce et projets digitaux</strong>, j'assiste
+            mes clients à chaque étape de leurs processus de mise en conformité et lors de la négociation de
+            leurs contrats. J'ai également effectué des détachements de longue durée auprès d'entreprises
+            industrielles et de banques, renforçant ma compréhension des enjeux opérationnels des entreprises.
+          </p>
+          <p>
+            Passionné par le droit du <strong>jeu vidéo et de l'e-sport</strong>, j'interviens régulièrement
+            sur ces sujets et m'intéresse aux questions liées à la <strong>cybersécurité</strong> et aux
+            <strong>véhicules autonomes</strong>.
+          </p>
+        </div>
+
+        <aside class="about-sidebar">
+          <div class="sidebar-block">
+            <p class="sidebar-label">Barreau</p>
+            <p class="sidebar-value">Paris — depuis 2019</p>
+          </div>
+          <div class="sidebar-block">
+            <p class="sidebar-label">Cabinet</p>
+            <p class="sidebar-value">
+              <a href="https://www.august-debouzy.com" target="_blank" rel="noopener">August Debouzy</a>
+            </p>
+          </div>
+          <div class="sidebar-block">
+            <p class="sidebar-label">Langues</p>
+            <p class="sidebar-value">Français · Anglais</p>
+          </div>
+          <div class="sidebar-block">
+            <p class="sidebar-label">Téléphone</p>
+            <p class="sidebar-value"><a href="tel:+33145615982">+33 1 45 61 59 82</a></p>
+          </div>
+          <div class="sidebar-block">
+            <p class="sidebar-label">LinkedIn</p>
+            <p class="sidebar-value">
+              <a href="https://www.linkedin.com/in/ninirobinavocat/" target="_blank" rel="noopener">ninirobinavocat</a>
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======== EXPERTISES ======== -->
+    <section class="section" id="expertises" style="background: var(--color-surface); padding-left: 0; padding-right: 0;">
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem);">
+        <p class="section-eyebrow">Domaines d'intervention</p>
+        <h2 class="section-title">Expertises</h2>
+        <p class="section-intro">
+          Une approche transversale que j'ai construite pour couvrir l'ensemble des enjeux juridiques liés aux technologies,
+          aux données et à la propriété intellectuelle.
+        </p>
+
+        <div class="expertise-grid">
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+            <h3>Protection des données personnelles</h3>
+            <p>Audits de conformité RGPD, accompagnement dans la mise en conformité, gestion des violations de données, négociation de contrats de sous-traitance et transferts internationaux.</p>
+          </article>
+
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg>
+            <h3>Propriété Intellectuelle</h3>
+            <p>Brevets, marques, droits d'auteur, logiciels, design. Stratégies de protection et défense des actifs immatériels dans l'environnement numérique.</p>
+          </article>
+
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <h3>Droit du Numérique & IT</h3>
+            <p>Contrats informatiques, projets digitaux, développement logiciel, SaaS, cloud computing. Accompagnement de la transformation numérique des entreprises.</p>
+          </article>
+
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <h3>E-Commerce</h3>
+            <p>Conditions générales de vente, réglementation des plateformes, publicité en ligne, encadrement des pratiques commerciales et conformité aux directives européennes.</p>
+          </article>
+
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <h3>E-Sport & Jeux Vidéo</h3>
+            <p>Encadrement juridique des compétitions e-sportives, contrats de sponsoring, droits de diffusion, propriété intellectuelle des jeux vidéo et régulation du secteur.</p>
+          </article>
+
+          <article class="expertise-card animate-on-scroll">
+            <svg class="expertise-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <h3>Cybersécurité</h3>
+            <p>Gestion des incidents de sécurité, conformité réglementaire (NIS2, DORA), protection des systèmes d'information et accompagnement en cas de cyberattaques.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PARCOURS ======== -->
+    <section class="section" id="parcours">
+      <p class="section-eyebrow">Parcours</p>
+      <h2 class="section-title">Formation & Expérience</h2>
+      <p class="section-intro">
+        Un parcours que j'ai construit entre formation académique d'excellence et immersion dans des cabinets
+        de référence en droit des technologies.
+      </p>
+
+      <div class="timeline animate-on-scroll">
+        <div class="timeline-item">
+          <div class="timeline-dot timeline-dot--active"></div>
+          <p class="timeline-date">Depuis 2019</p>
+          <h3 class="timeline-title">Senior Associate</h3>
+          <p class="timeline-org">August Debouzy — Paris</p>
+          <p class="timeline-desc">Équipe Technologies, Propriété Intellectuelle et Média. Je conseille et assiste mes clients en protection des données, projets numériques, e-commerce et médias.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Avant 2019</p>
+          <h3 class="timeline-title">Avocat collaborateur</h3>
+          <p class="timeline-org">Cabinets spécialisés en droit des technologies</p>
+          <p class="timeline-desc">J'ai exercé au sein de cabinets de référence, notamment Alain Bensoussan Avocats, spécialisé depuis 1978 dans le droit des technologies avancées.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">Stages formatifs</p>
+          <h3 class="timeline-title">Stages en PI & TMT</h3>
+          <p class="timeline-org">Linklaters · Safran · Norman Avocats</p>
+          <p class="timeline-desc">J'ai effectué des stages en départements PI et TMT au sein de structures internationales et industrielles, ce qui m'a apporté une compréhension approfondie des enjeux corporate.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">2019</p>
+          <h3 class="timeline-title">Admission au Barreau de Paris</h3>
+          <p class="timeline-org">HEDAC — Haute École des Avocats Conseils (Versailles)</p>
+          <p class="timeline-desc">J'ai suivi ma formation professionnelle d'avocat à l'école du Barreau de Versailles.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">2018</p>
+          <h3 class="timeline-title">LLM in Intellectual Property & Information Law</h3>
+          <p class="timeline-org">King's College London</p>
+          <p class="timeline-desc">Mon mémoire portait sur « Can autonomous vehicles manufacturers dodge GDPR? ». J'y ai étudié le Privacy & Information Law, l'E-Commerce Law et le Competition & IP.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <p class="timeline-date">2016</p>
+          <h3 class="timeline-title">Master 2 — Droit de la Propriété Industrielle</h3>
+          <p class="timeline-org">Université Paris II Panthéon-Assas</p>
+          <p class="timeline-desc">Brevets, marques, droits d'auteur, logiciels, dessins et modèles, contrats de PI, droit de la concurrence. J'ai été quart-de-finaliste du concours CN2PI 2016.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PUBLICATIONS ======== -->
+    <section class="section" id="publications" style="background: var(--color-surface); padding-left: 0; padding-right: 0;">
+      <div style="max-width: var(--max-width); margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem);">
+        <p class="section-eyebrow">Publications & Interventions</p>
+        <h2 class="section-title">Contributions récentes</h2>
+        <p class="section-intro">
+          Mes articles, analyses juridiques et interventions médiatiques sur les sujets d'actualité
+          en droit des données, de la tech et de l'e-sport.
+        </p>
+
+        <div class="publications-list">
+          <a href="https://www.august-debouzy.com/en/blog/2255-toward-a-two-tier-liability-regime-for-online-platforms-analysis-of-the-cjeus-russmedia-decision" target="_blank" rel="noopener" class="publication-item animate-on-scroll">
+            <svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <div class="pub-content">
+              <span class="pub-tag">Article · IT & Data Protection</span>
+              <p class="pub-title">Vers un régime de responsabilité à deux vitesses pour les plateformes ? Analyse de l'arrêt Russmedia de la CJUE</p>
+              <p class="pub-meta">Avec Florence Chafiol · Décembre 2025</p>
+            </div>
+          </a>
+
+          <a href="https://www.august-debouzy.com/en/blog/2215-entry-into-force-of-directive-eu-2019882-accessibility-by-design" target="_blank" rel="noopener" class="publication-item animate-on-scroll">
+            <svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <div class="pub-content">
+              <span class="pub-tag">Article · Accessibilité</span>
+              <p class="pub-title">Entrée en vigueur de la Directive (UE) 2019/882 : l'accessibilité dès la conception</p>
+              <p class="pub-meta">Avec Marc Mossé · Juillet 2025</p>
+            </div>
+          </a>
+
+          <a href="https://www.august-debouzy.com/en/blog/2167-august-debouzy-advised-quable-in-its-merger-with-ibexa" target="_blank" rel="noopener" class="publication-item animate-on-scroll">
+            <svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div class="pub-content">
+              <span class="pub-tag">Deal · M&A Tech</span>
+              <p class="pub-title">August Debouzy a conseillé Quable dans le cadre de sa fusion avec Ibexa (groupe QNTM)</p>
+              <p class="pub-meta">2025</p>
+            </div>
+          </a>
+
+          <a href="https://www.august-debouzy.com/en/blog/2129-gdpr-and-ai-a-case-study-of-extraterritorial-gdpr-application-with-clearview-ai-decisions" target="_blank" rel="noopener" class="publication-item animate-on-scroll">
+            <svg class="pub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <div class="pub-content">
+              <span class="pub-tag">Article · RGPD & IA</span>
+              <p class="pub-title">RGPD et IA : cas pratique de l'application extraterritoriale du RGPD avec les décisions Clearview AI</p>
+              <p class="pub-meta">Avec Florence Chafiol · Octobre 2024</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Distinction -->
+        <div class="distinction-banner animate-on-scroll">
+          <svg class="distinction-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="6"/>
+            <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+          </svg>
+          <div class="distinction-text">
+            <h3>Legal 500 EMEA 2025 — Leading Associate</h3>
+            <p>Je suis distingué « Leading Associate » par le Legal 500 EMEA 2025 dans la catégorie Data Privacy and Data Protection au sein de l'équipe d'August Debouzy, classée Tier 1.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CONTACT ======== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <p class="section-eyebrow" style="color: var(--color-gold-light);">Contact</p>
+          <h2>Prendre rendez-vous</h2>
+          <p>
+            Pour toute question relative à la protection de vos données, vos projets numériques,
+            votre propriété intellectuelle ou un sujet lié au droit de l'e-sport,
+            n'hésitez pas à me contacter.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+33145615982">+33 1 45 61 59 82</a>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>August Debouzy — Paris</span>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <a href="https://www.linkedin.com/in/ninirobinavocat/" target="_blank" rel="noopener">linkedin.com/in/ninirobinavocat</a>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:capy.nini@gmail.com">capy.nini@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <a href="https://www.august-debouzy.com/en/team/1915-robin-nini" target="_blank" rel="noopener">august-debouzy.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <form class="contact-form" id="contactForm" aria-label="Formulaire de contact">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Prénom</label>
+                <input type="text" id="fname" name="fname" placeholder="Votre prénom" autocomplete="given-name" required>
+              </div>
+              <div class="form-group">
+                <label for="lname">Nom</label>
+                <input type="text" id="lname" name="lname" placeholder="Votre nom" autocomplete="family-name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Objet</label>
+              <input type="text" id="subject" name="subject" placeholder="Ex: Consultation RGPD, Projet numérique..." required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Décrivez votre besoin..." required></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn--gold" id="submitBtn" aria-label="Envoyer le message">Envoyer</button>
+            </div>
+
+            <!-- Confirmation message -->
+            <div class="form-confirmation" id="formConfirmation" hidden>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold-light)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <p>Votre client mail va s'ouvrir avec le message pré-rempli. Cliquez sur « Envoyer » dans votre messagerie pour finaliser l'envoi.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">Robin<span>.</span>Nini</div>
+      <nav class="footer-links" aria-label="Navigation secondaire">
+        <a href="/mentions-legales">Mentions légales</a>
+        <a href="/politique-confidentialite">Politique de confidentialité</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2025 Robin Nini — Avocat au Barreau de Paris — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script>
+    /* Mobile nav */
+    const navToggle = document.getElementById("navToggle");
+    const mainNav = document.getElementById("mainNav");
+    navToggle.addEventListener("click", () => {
+      const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+      navToggle.setAttribute("aria-expanded", !isOpen);
+      navToggle.setAttribute("aria-label", isOpen ? "Ouvrir le menu" : "Fermer le menu");
+      mainNav.classList.toggle("open");
+    });
+
+    /* Close mobile nav on link click */
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    /* Scroll animation observer */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+
+    document.querySelectorAll(".animate-on-scroll").forEach(el => observer.observe(el));
+
+    /* Smooth scroll for anchor links */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute("href"));
+        if (target) {
+          const offset = 80;
+          const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top, behavior: "smooth" });
+        }
+      });
+    });
+
+    /* =============================================
+       CONTACT FORM → mailto:capy.nini@gmail.com
+       ============================================= */
+    const contactForm = document.getElementById("contactForm");
+    const formConfirmation = document.getElementById("formConfirmation");
+
+    contactForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      // Honeypot check
+      if (contactForm.querySelector('[name="_honey"]').value) return;
+
+      const fname = document.getElementById("fname").value.trim();
+      const lname = document.getElementById("lname").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const subject = document.getElementById("subject").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      // Build mailto
+      const recipient = "capy.nini@gmail.com";
+      const mailSubject = encodeURIComponent(subject || "Contact depuis robin-nini-avocat.fr");
+      const mailBody = encodeURIComponent(
+        `Bonjour Maître Nini,\n\n` +
+        `${message}\n\n` +
+        `---\n` +
+        `Prénom : ${fname}\n` +
+        `Nom : ${lname}\n` +
+        `Email : ${email}\n` +
+        `Objet : ${subject}`
+      );
+
+      const mailtoLink = `mailto:${recipient}?subject=${mailSubject}&body=${mailBody}`;
+      window.location.href = mailtoLink;
+
+      // Show confirmation
+      formConfirmation.hidden = false;
+
+      // Change button state
+      const btn = document.getElementById("submitBtn");
+      btn.textContent = "Ouverture de votre messagerie…";
+      btn.disabled = true;
+
+      // Reset after 5 seconds
+      setTimeout(() => {
+        btn.textContent = "Envoyer";
+        btn.disabled = false;
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
